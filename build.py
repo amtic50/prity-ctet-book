@@ -4,6 +4,7 @@ from hindi_study import HI_BODIES, HI_TITLES
 from balanced import BAL
 from simple_study import SIMPLE_EN, SIMPLE_HI
 from cards import CARDS_EN, CARDS_HI
+from papers_data import PAPERS
 for _k in CARDS_EN: SIMPLE_EN[_k]+=CARDS_EN[_k]; SIMPLE_HI[_k]+=CARDS_HI[_k]
 HI_BODIES.update(SIMPLE_HI)
 HI_TITLES['pyq']='📜 पिछले वर्षों के मूल प्रश्नपत्र (CBSE)'
@@ -73,26 +74,16 @@ def md_table(title):
 # Original previous year papers: official CBSE CTET site ctet.nic.in only.
 # Session pages + final answer keys are on ctet.nic.in; paper zips are the
 # download links published on those official pages.
-PYQ_HTML="""<h2>Previous Year Papers — Original CBSE Papers</h2>
-<p><b>Original question papers from the official CTET website (ctet.nic.in) only.</b> No generated or paraphrased questions here. Tap a button to open/download the original Paper-II booklet (zip) and the official final answer key (PDF). In each zip, use the <b>Main (Eng+Hin)</b> booklet plus the <b>Assamese</b> supplement. Attempt on paper with a 150-minute timer, then check with the answer key for your set.</p>
-<h3>February 2026 — exam 7–8 Feb 2026 (Paper-II)</h3>
-<p><a class="dl" href="https://ctet.nic.in/question-paper-feb-2026/" target="_blank" rel="noopener">⬇ Official page: Question Paper Feb 2026 (ctet.nic.in)</a></p>
-<p><a class="dl" href="https://drive.google.com/file/d/1ELsT1Khh1y67V_vF6uSrVBX9SU0jXlUG/view?usp=sharing" target="_blank" rel="noopener">⬇ Paper-II 7 Feb, Set W (zip, link from ctet.nic.in)</a>
-<a class="dl" href="https://drive.google.com/file/d/1ocIPCYaNc35_4RmShnkRF_PZQC0_D-XT/view?usp=sharing" target="_blank" rel="noopener">⬇ Paper-II 8 Feb, Set H (zip)</a></p>
-<p><a class="dl" href="https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/04/202604011258134140.pdf" target="_blank" rel="noopener">⬇ Final Answer Key Paper-II 7 Feb 2026 (PDF)</a>
-<a class="dl" href="https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/04/20260401628564007.pdf" target="_blank" rel="noopener">⬇ Final Answer Key Paper-II 8 Feb 2026 (PDF)</a></p>
-<h3>December 2024 — exam 14–15 Dec 2024 (Paper-II)</h3>
-<p><a class="dl" href="https://ctet.nic.in/question-paper-dec-2024/" target="_blank" rel="noopener">⬇ Official page: Question Paper Dec 2024 (ctet.nic.in)</a></p>
-<p><a class="dl" href="https://drive.google.com/file/d/17-WxQfIIohol-KEF_nJw-6RBd1FOUB4w/view?usp=sharing" target="_blank" rel="noopener">⬇ Paper-II 14 Dec, Set D (zip, link from ctet.nic.in)</a>
-<a class="dl" href="https://drive.google.com/file/d/1oqAxEJs7MhNFfGIvmzpCE4hQJ2E7jJ28/view?usp=sharing" target="_blank" rel="noopener">⬇ Paper-II 15 Dec, Set L (zip)</a></p>
-<p><a class="dl" href="https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2025/01/2025012315.pdf" target="_blank" rel="noopener">⬇ Final Answer Key Paper-II Dec 2024 (PDF)</a></p>
-<h3>July 2024 — exam 7 July 2024 (Paper-II)</h3>
-<p><a class="dl" href="https://ctet.nic.in/question-paper-july-2024/" target="_blank" rel="noopener">⬇ Official page: Question Paper July 2024 (ctet.nic.in)</a></p>
-<p><a class="dl" href="https://drive.google.com/file/d/16UYhtfjhq8PyTDSn4CUmrKGQ9sjOqQWY/view?usp=sharing" target="_blank" rel="noopener">⬇ Paper-II Set I (zip, link from ctet.nic.in)</a></p>
-<p><a class="dl" href="https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2024/08/2024080769.pdf" target="_blank" rel="noopener">⬇ Final Answer Key Paper-II July 2024 (PDF)</a></p>
-<p><a class="dl" href="https://ctet.nic.in/archive/" target="_blank" rel="noopener">⬇ All previous year papers — official archive (ctet.nic.in)</a>
-<a class="dl" href="https://ctet.nic.in/previous-year-final-answer-key/" target="_blank" rel="noopener">⬇ All final answer keys (ctet.nic.in)</a></p>
-<p><small>Source verified 10 Dec 2026 from ctet.nic.in Archive → Previous Year Question Paper. Paper zips open on Google Drive because that is where CBSE's official page links them; answer-key PDFs are on CBSE's official CDN linked from ctet.nic.in.</small></p>"""
+PYQ_HTML="""<h2>Previous Year Papers — Original CBSE, Interactive</h2>
+<p><b>Original questions extracted from the official CBSE booklets</b> (ctet.nic.in): CDP Q1–30 + Social Science Q31–90 + <b>Assamese Language-I Q91–120</b> + <b>English Language-II Q121–150</b> = 150 questions, option order exactly as printed. Tap an option for instant right/wrong from the <b>official final answer key</b>. Use the 150-minute timer like the real exam.</p>
+<div id='pyqList'></div>
+<details><summary>⬇ Original PDF booklets &amp; answer keys (official ctet.nic.in)</summary>
+<p><a class="dl" href="https://ctet.nic.in/question-paper-feb-2026/" target="_blank" rel="noopener">Feb 2026 papers page</a>
+<a class="dl" href="https://ctet.nic.in/question-paper-dec-2024/" target="_blank" rel="noopener">Dec 2024 papers page</a>
+<a class="dl" href="https://ctet.nic.in/question-paper-july-2024/" target="_blank" rel="noopener">July 2024 papers page</a>
+<a class="dl" href="https://ctet.nic.in/previous-year-final-answer-key/" target="_blank" rel="noopener">Final answer keys</a>
+<a class="dl" href="https://ctet.nic.in/archive/" target="_blank" rel="noopener">All previous year papers archive</a></p>
+<p><small>Sets used: Feb 2026 Set W (7 Feb), Dec 2024 Set D (14 Dec), July 2024 Set I (7 July). Answer-key codes A–F mean CBSE accepted two options; Z means all options accepted.</small></p></details>"""
 
 chapters=[
  ("plan","📅 2-Day Plan & Pattern", f"""
@@ -159,6 +150,9 @@ main{{flex:1;padding:16px;min-width:0}}.chapter{{background:var(--card);border:1
 body.dark .opt.correct{{background:#14532d;color:#dcfce7}}body.dark .opt.wrong{{background:#7f1d1d;color:#fee2e2}}
 .expl{{display:none;background:var(--bg);border-radius:10px;padding:10px;margin-top:9px}}.expl.show{{display:block}}
 .score{{font-weight:700;font-size:17px}}
+.timer{{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}}
+.passage{{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:10px 0}}
+.passage summary{{cursor:pointer;font-weight:700}}
 .card{{border:1px solid var(--bd);border-radius:12px;padding:10px 12px;margin:9px 0;background:var(--bg)}}.card summary{{cursor:pointer;font-weight:700;font-size:16px;padding:6px 0}}
 .dl{{display:inline-block;margin:5px 6px 5px 0;padding:12px 14px;border:1px solid var(--acc);border-radius:12px;color:var(--acc);font-weight:700;text-decoration:none;background:var(--bg)}}
 .listen{{min-height:44px;padding:10px 14px;font-size:15px;font-weight:600;margin:8px 0;border-radius:12px}}
@@ -171,7 +165,7 @@ body.tts-on #ttsbar{{transform:translate(-50%,0);opacity:1;visibility:visible;po
 #ttsstatus{{color:var(--mut);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:24vw}}
 @media(max-width:760px){{body{{font-size:17.5px}}header p{{display:none}}nav{{position:fixed;left:0;right:0;top:auto;bottom:0;width:auto;height:calc(48px + env(safe-area-inset-bottom));display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;background:var(--card);border-top:1px solid var(--bd);padding:4px 4px calc(4px + env(safe-area-inset-bottom));z-index:20;scrollbar-width:none}}nav a{{flex:none;white-space:nowrap;font-size:12.5px;line-height:1.25;padding:7px 8px}}#ttsbar{{bottom:calc(56px + env(safe-area-inset-bottom))}}main{{padding:8px 8px calc(72px + env(safe-area-inset-bottom))}}body.tts-on main{{padding-bottom:calc(124px + env(safe-area-inset-bottom))}}.chapter{{padding:14px 12px;margin-bottom:12px;border-radius:12px}}table{{font-size:15px}}.q{{padding:12px}}.opt{{padding:12px;font-size:16px}}}}
 </style></head><body>
-<header><div class="hrow"><div class="htitle"><h1>📚 Prity CTET Book</h1><p><span class="i18n-en">Paper-II Social Science • Exam Sun 13 Dec 2026 • 100 MCQs + Original CBSE Papers</span><span class="i18n-hi" hidden>पेपर-II सामाजिक विज्ञान • परीक्षा रविवार 13 दिसंबर 2026</span></p></div>
+<header><div class="hrow"><div class="htitle"><h1>📚 Prity CTET Book</h1><p><span class="i18n-en">Paper-II Social Science • Exam Sun 13 Dec 2026 • 100 MCQs + 3 Original CBSE Papers (150 each)</span><span class="i18n-hi" hidden>पेपर-II सामाजिक विज्ञान • परीक्षा रविवार 13 दिसंबर 2026</span></p></div>
 <div id="studylang" role="group" aria-label="Study material language"><button id="sl-en" onclick="setStudyLang('en')">English</button><button id="sl-hi" onclick="setStudyLang('hi')">हिंदी</button></div>
 <button id="toolsbtn" aria-label="Search and settings" onclick="document.getElementById('tools').classList.toggle('open')">☰</button></div>
 <div id="tools"><div class="bar"><input type="search" id="search" placeholder="Search chapters & questions…">
@@ -182,10 +176,13 @@ body.tts-on #ttsbar{{transform:translate(-50%,0);opacity:1;visibility:visible;po
 <select id="ttsspeed" aria-label="Speech speed"><option value="0.8">0.8×</option><option value="0.95" selected>0.95×</option><option value="1.15">1.15×</option></select>
 <span id="ttsstatus">🔊 Speaking…</span></div>
 <div class="layout"><nav>{nav}</nav><main>{secs}
-<footer><p><small>Practice MCQs are original. Previous Year Papers tab links only to original CBSE papers and final answer keys on the official CTET website ctet.nic.in.</small></p></footer></main></div>
+<footer><p><small>Practice MCQs are original. Previous Year Papers are the original CBSE questions (Feb 2026 Set W, Dec 2024 Set D, July 2024 Set I) extracted from official ctet.nic.in booklets, with official final answer keys.</small></p></footer></main></div>
 <script>
 const Q={json.dumps(qs,ensure_ascii=False)};
 let filter='All',answered={{}},correct=0;
+const PAPERS={json.dumps(PAPERS,ensure_ascii=False)};
+let pyqPaper=(PAPERS[0]||{{}}).id,pyqSec='All',pyqAnswered={{}};
+let pyqTimer={{left:150*60,running:false,int:null,paper:null}};
 const cats=['All','CDP','SST Content','SST Pedagogy','Assamese','English'];
 function lang(){{return document.getElementById('lang').value}}
 let studyLang=localStorage.getItem('ctet-study-lang')||'hi';
@@ -217,14 +214,59 @@ function render(){{
  }});
 }}
 function answer(id,i){{if(id in answered)return;answered[id]=i;const q=Q.find(x=>x.id==id);if(i==q.ans)correct++;render();progress()}}
+function esc(t){{return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}}
+function pyqCur(){{return PAPERS.find(p=>p.id==pyqPaper)||PAPERS[0]}}
+function pyqScore(p){{const a=pyqAnswered[p.id]||{{}};let c=0;
+ p.questions.forEach(q=>{{if(q.n in a&&q.ans.includes(a[q.n]))c++}});
+ return {{correct:c,answered:Object.keys(a).length}}}}
+function fmtT(sec){{const m=Math.floor(sec/60),ss=sec%60;return String(m).padStart(2,'0')+':'+String(ss).padStart(2,'0')}}
+function renderPYQ(){{
+ const el=document.getElementById('pyqList');if(!el||!PAPERS.length)return;
+ const p=pyqCur();pyqPaper=p.id;
+ const secs=['All','CDP','Social Science','Assamese L1','English L2'];
+ const sc=pyqScore(p);const a=pyqAnswered[p.id]||{{}};
+ let h=`<div class="chips">${{PAPERS.map(x=>`<button class="chip ${{x.id==pyqPaper?'on':''}}" onclick="pyqPaper='${{x.id}}';pyqSec='All';resetTimer();renderPYQ()">${{x.label}}</button>`).join('')}}</div>
+ <p class="score">${{p.label}} — Set ${{p.set}} • Score: ${{sc.correct}} / ${{sc.answered}} answered (of ${{p.questions.length}})</p>
+ <p><span class="timer" id="pyqtimer">${{fmtT(pyqTimer.left)}}</span>
+ <button onclick="toggleTimer()" id="timerbtn">${{pyqTimer.running?'⏸ Pause timer':'▶ Start 150-min timer'}}</button>
+ <button onclick="resetTimer();renderPYQ()">↺ Reset timer</button>
+ <button onclick="pyqAnswered[pyqPaper]={{}};renderPYQ();progress()">↺ Retry this paper</button></p>
+ <div class="chips">${{secs.map(x=>`<button class="chip ${{x==pyqSec?'on':''}}" onclick="pyqSec='${{x}}';renderPYQ()">${{x}}</button>`).join('')}}</div>`;
+ el.innerHTML=h;
+ p.questions.filter(q=>pyqSec=='All'||q.sec==pyqSec).forEach(q=>{{
+  const d=document.createElement('div');d.className='q';d.dataset.search=(q.q+' '+q.sec+' q'+q.n).toLowerCase();
+  const done=q.n in a;const ok=done&&q.ans.includes(a[q.n]);
+  const keyTxt=q.key=='Z'?'Official key: Z — all options accepted':(q.ans.length>1?'Official key accepts: '+q.ans.map(i=>'('+(i+1)+')').join(' and '):'Correct answer: ('+(q.ans[0]+1)+')');
+  d.innerHTML=(q.passage?`<details class="passage" open><summary>📖 Passage (Q${{q.passageFrom}}–${{q.passageTo}})</summary><p>${{esc(q.passage)}}</p></details>`:'')+
+   `<div class="cat">${{q.sec}} • Q${{q.n}}</div><h4>${{q.n}}. ${{esc(q.q)}}</h4>
+    <button class="listen" onclick="speakPYQ(${{q.n}},this)">🔊 Listen question</button>`+
+   q.opts.map((o,i)=>{{let cls='';if(done){{if(q.ans.includes(i))cls='correct';else if(i==a[q.n])cls='wrong'}}
+     return `<button class="opt ${{cls}}" onclick="answerPYQ(${{q.n}},${{i}})">(${{i+1}}) ${{esc(o)}}</button>`}}).join('')+
+   `<div class="expl ${{done?'show':''}}"><b>${{done?(ok?'✅ Correct!':'❌ Wrong')+' — '+keyTxt:''}}</b></div>`;
+  el.appendChild(d);
+ }});
+}}
+function answerPYQ(n,i){{const p=pyqCur();pyqAnswered[p.id]=pyqAnswered[p.id]||{{}};
+ if(n in pyqAnswered[p.id])return;pyqAnswered[p.id][n]=i;renderPYQ();progress()}}
+function toggleTimer(){{if(pyqTimer.running){{clearInterval(pyqTimer.int);pyqTimer.running=false}}
+ else{{pyqTimer.running=true;pyqTimer.int=setInterval(()=>{{if(pyqTimer.left>0)pyqTimer.left--;
+   const t=document.getElementById('pyqtimer');if(t)t.textContent=fmtT(pyqTimer.left);
+   if(pyqTimer.left<=0){{clearInterval(pyqTimer.int);pyqTimer.running=false;
+     const b=document.getElementById('timerbtn');if(b)b.textContent='⏰ Time up!';}}}},1000)}}
+ const b=document.getElementById('timerbtn');if(b)b.textContent=pyqTimer.running?'⏸ Pause timer':'▶ Start 150-min timer'}}
+function resetTimer(){{clearInterval(pyqTimer.int);pyqTimer={{left:150*60,running:false,int:null,paper:pyqPaper}}}}
+function speakPYQ(n,btn){{const p=pyqCur();const q=p.questions.find(x=>x.n==n);if(!q)return;
+ const lang=q.sec=='Assamese L1'?'as-IN':'en-IN';
+ speakParts([{{text:'Question '+q.n+'. '+q.q+' Options: '+q.opts.map((o,i)=>'('+(i+1)+') '+o).join('. '),lang:lang}}],btn?btn.closest('.q'):null)}}
+
 function progress(){{const read=document.querySelectorAll('.readbox:checked').length;const total=9+100;const done=read+Object.keys(answered).length;
  document.getElementById('prog').style.width=(done/total*100)+'%';
  document.getElementById('progtxt').textContent=`Progress: ${{read}}/8 chapters read • ${{Object.keys(answered).length}}/100 MCQs • Score ${{correct}}`;
- localStorage.setItem('ctet-progress-v3',JSON.stringify({{answered,correct,read:[...document.querySelectorAll('.readbox:checked')].map(x=>x.dataset.ch)}}))}}
+ localStorage.setItem('ctet-progress-v4',JSON.stringify({{answered,correct,pyqAnswered,read:[...document.querySelectorAll('.readbox:checked')].map(x=>x.dataset.ch)}}))}}
 document.getElementById('lang').onchange=()=>{{stopTTS();render()}};
 document.getElementById('theme').onclick=e=>{{document.body.classList.toggle('dark');e.target.textContent=document.body.classList.contains('dark')?'☀️ Light':'🌙 Dark';localStorage.setItem('ctet-theme',document.body.classList.contains('dark')?'dark':'light')}};
 if(localStorage.getItem('ctet-theme')=='dark'){{document.body.classList.add('dark');document.getElementById('theme').textContent='☀️ Light'}}
-try{{const s=JSON.parse(localStorage.getItem('ctet-progress-v3')||'{{}}');answered=s.answered||{{}};correct=s.correct||0;(s.read||[]).forEach(c=>{{const b=document.querySelector(`.readbox[data-ch="${{c}}"]`);if(b)b.checked=true}})}}catch(e){{}}
+try{{const s=JSON.parse(localStorage.getItem('ctet-progress-v4')||localStorage.getItem('ctet-progress-v3')||'{{}}');answered=s.answered||{{}};correct=s.correct||0;pyqAnswered=s.pyqAnswered||{{}};(s.read||[]).forEach(c=>{{const b=document.querySelector(`.readbox[data-ch="${{c}}"]`);if(b)b.checked=true}})}}catch(e){{}}
 document.querySelectorAll('.readbox').forEach(b=>b.onchange=progress);
 document.getElementById('search').oninput=e=>{{const v=e.target.value.toLowerCase();
  document.querySelectorAll('.chapter').forEach(s=>{{if(s.id=='practice'||s.id=='pyq')return;const vis=s.querySelector(studyLang=='hi'?'.study-hi':'.study-en');s.style.display=(vis?vis.textContent:s.textContent).toLowerCase().includes(v)?'':'none'}});
@@ -290,7 +332,7 @@ function toggleTTS(){{if(!('speechSynthesis' in window)){{ttsStatus('🔇 Text-t
  else if(speechSynthesis.paused){{speechSynthesis.resume();ttsStatus('🔊 Speaking…');showTTSBar(true)}}
  else showTTSBar(false)}}
 function speakChapter(id,btn){{const sec=document.getElementById(id);if(!sec)return;
- if(id=='pyq'){{speakParts([studyLang=='hi'?{{text:'पिछले वर्षों के मूल CBSE प्रश्नपत्र। आधिकारिक वेबसाइट से प्रश्नपत्र और उत्तर कुंजी डाउनलोड करें।',lang:'hi-IN'}}:{{text:'Original CBSE previous year papers. Download the paper and answer key from the official website.',lang:'en-IN'}}],sec);return}}
+ if(id=='pyq'){{speakParts([studyLang=='hi'?{{text:'पिछले वर्षों के मूल CBSE प्रश्नपत्र। आधिकारिक वेबसाइट से प्रश्नपत्र और उत्तर कुंजी डाउनलोड करें।',lang:'hi-IN'}}:{{text:'Original CBSE previous year papers. Choose a paper, start the timer, tap an option for instant right or wrong.',lang:'en-IN'}}],sec);return}}
  if(id=='practice'){{speakParts([studyLang=='hi'
    ?{{text:'अभ्यास अध्याय। किसी भी प्रश्न पर प्रश्न सुनें बटन दबाएँ, फिर उत्तर चुनें और व्याख्या सुनें।',lang:'hi-IN'}}
    :{{text:'Practice chapter. Tap Listen question on any question, choose an answer, then listen to the explanation.',lang:'en-IN'}}],sec);return}}
@@ -314,7 +356,7 @@ else{{document.querySelectorAll('.listen,#ttstoggle').forEach(b=>b.disabled=true
 document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>stopTTS()));
 window.addEventListener('hashchange',()=>stopTTS());
 setStudyLang(studyLang,true);
-render();progress();
+render();renderPYQ();progress();
 </script></body></html>"""
 open('index.html','w').write(page)
-open('README.md','w').write("# Prity CTET Fast-Track Book\n\nInteractive CTET Paper-II Social Science book: Hindi/English revision, 100 balanced practice MCQs, Previous Year Papers tab linking ONLY to original CBSE Paper-II papers and final answer keys on official ctet.nic.in (Feb 2026, Dec 2024, July 2024), text-to-speech. Generated PYQ/full-paper questions removed 10 Dec 2026.\n\nLive: https://amtic50.github.io/prity-ctet-book/\n")
+open('README.md','w').write("# Prity CTET Fast-Track Book\n\nInteractive CTET Paper-II Social Science book: Hindi/English revision, 100 balanced practice MCQs, Previous Year Papers tab: original CBSE Paper-II questions extracted/OCR'd from official ctet.nic.in booklets (Feb 2026 Set W, Dec 2024 Set D, July 2024 Set I; CDP+SST+Assamese L1+English L2 = 150 each), interactive tap-answer with official final answer keys, 150-minute timer, text-to-speech.\n\nLive: https://amtic50.github.io/prity-ctet-book/\n")
