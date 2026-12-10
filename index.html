@@ -32,12 +32,12 @@ body.dark .opt.correct{background:#14532d;color:#dcfce7}body.dark .opt.wrong{bac
 .listen{min-height:44px;padding:10px 14px;font-size:15px;font-weight:600;margin:8px 0;border-radius:12px}
 .listen:active{background:var(--acc);color:#fff}
 .speaking{outline:3px solid var(--acc);outline-offset:2px}
-#ttsbar{position:fixed;left:50%;transform:translate(-50%,140%);bottom:calc(52px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;align-items:center;max-width:calc(100vw - 16px);padding:6px 8px;background:var(--card);border:1px solid var(--bd);border-radius:99px;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .25s}
-body.tts-on #ttsbar{transform:translate(-50%,0)}
-#ttsbar button{min-height:40px;min-width:44px;padding:8px 12px;font-size:16px;font-weight:700;border-radius:99px}
-#ttsbar select{min-height:40px;padding:6px;font-size:14px;border-radius:99px}
-#ttsstatus{color:var(--mut);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34vw}
-@media(max-width:760px){body{font-size:17.5px}header p{display:none}nav{position:fixed;left:0;right:0;top:auto;bottom:0;width:auto;height:auto;display:flex;overflow-x:auto;background:var(--card);border-top:1px solid var(--bd);padding:4px 4px calc(4px + env(safe-area-inset-bottom));z-index:20;scrollbar-width:none}nav a{white-space:nowrap;font-size:12.5px;padding:7px 8px}main{padding:8px 8px 64px}body.tts-on main{padding-bottom:128px}.chapter{padding:14px 12px;margin-bottom:12px;border-radius:12px}table{font-size:15px}.q{padding:12px}.opt{padding:12px;font-size:16px}}
+#ttsbar{position:fixed;left:50%;transform:translate(-50%,calc(100% + 90px));bottom:16px;z-index:30;display:flex;gap:5px;align-items:center;max-width:calc(100vw - 16px);padding:4px 6px;background:var(--card);border:1px solid var(--bd);border-radius:99px;box-shadow:0 6px 24px rgba(0,0,0,.25);opacity:0;visibility:hidden;pointer-events:none;transition:transform .25s,opacity .2s,visibility 0s .25s}
+body.tts-on #ttsbar{transform:translate(-50%,0);opacity:1;visibility:visible;pointer-events:auto;transition:transform .25s,opacity .2s}
+#ttsbar button{min-height:36px;min-width:40px;padding:6px 10px;font-size:15px;font-weight:700;border-radius:99px}
+#ttsbar select{min-height:36px;padding:4px;font-size:13px;border-radius:99px}
+#ttsstatus{color:var(--mut);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:24vw}
+@media(max-width:760px){body{font-size:17.5px}header p{display:none}nav{position:fixed;left:0;right:0;top:auto;bottom:0;width:auto;height:calc(48px + env(safe-area-inset-bottom));display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;background:var(--card);border-top:1px solid var(--bd);padding:4px 4px calc(4px + env(safe-area-inset-bottom));z-index:20;scrollbar-width:none}nav a{flex:none;white-space:nowrap;font-size:12.5px;line-height:1.25;padding:7px 8px}#ttsbar{bottom:calc(56px + env(safe-area-inset-bottom))}main{padding:8px 8px calc(72px + env(safe-area-inset-bottom))}body.tts-on main{padding-bottom:calc(124px + env(safe-area-inset-bottom))}.chapter{padding:14px 12px;margin-bottom:12px;border-radius:12px}table{font-size:15px}.q{padding:12px}.opt{padding:12px;font-size:16px}}
 </style></head><body>
 <header><div class="hrow"><div class="htitle"><h1>📚 Prity CTET Book</h1><p><span class="i18n-en">Paper-II Social Science • Exam Sun 13 Dec 2026 • 100 MCQs + PYQ</span><span class="i18n-hi" hidden>पेपर-II सामाजिक विज्ञान • परीक्षा रविवार 13 दिसंबर 2026</span></p></div>
 <div id="studylang" role="group" aria-label="Study material language"><button id="sl-en" onclick="setStudyLang('en')">English</button><button id="sl-hi" onclick="setStudyLang('hi')">हिंदी</button></div>
@@ -202,7 +202,7 @@ function startKeepAlive(){stopKeepAlive();
  ttsKeepAlive=setInterval(()=>{if('speechSynthesis' in window&&speechSynthesis.speaking&&!speechSynthesis.paused)speechSynthesis.resume()},5000)}
 function stopKeepAlive(){if(ttsKeepAlive){clearInterval(ttsKeepAlive);ttsKeepAlive=null}}
 function speakNext(token){if(token!=ttsToken)return;
- if(!ttsQueue.length){stopKeepAlive();clearHighlight();ttsStatus(studyLang=='hi'?'✅ सुनना पूरा हुआ':'✅ Finished listening');setTimeout(()=>{if(token==ttsToken)showTTSBar(false)},1200);return}
+ if(!ttsQueue.length){stopKeepAlive();clearHighlight();ttsStatus(studyLang=='hi'?'✅ सुनना पूरा हुआ':'✅ Finished listening');showTTSBar(false);return}
  const item=ttsQueue.shift(),u=new SpeechSynthesisUtterance(item.text);
  u.lang=item.lang;u.pitch=1;u.volume=1;
  u.rate=parseFloat(document.getElementById('ttsspeed').value)||0.95;
