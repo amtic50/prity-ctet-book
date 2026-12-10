@@ -5,6 +5,26 @@ from balanced import BAL
 from simple_study import SIMPLE_EN, SIMPLE_HI
 from cards import CARDS_EN, CARDS_HI
 from papers_data import PAPERS
+try:
+    from papers_hindi import PH
+except ImportError:
+    PH={}
+# Merge Hindi + explanations into papers. CDP/SST Hindi is OCR-transcribed
+# from the original booklet Hindi; Assamese/English Hindi is meaning help
+# (booklet has no Hindi version for those sections). Sample repeats reuse
+# the original question's Hindi/explanation by exact question text.
+_by_q={}
+for _p in PAPERS[:3]:
+    for _q in _p['questions']:
+        _d=PH.get(f"{_p['id']}-{_q['n']}")
+        if _d:
+            _q.update({k:_d[k] for k in ('hq','hopts','expl','hexpl') if _d.get(k)})
+            _by_q[_q['q']]={k:_q[k] for k in ('hq','hopts','expl','hexpl') if _q.get(k)}
+for _p in PAPERS[3:]:
+    for _q in _p['questions']:
+        _d=PH.get(f"sample-{_q['n']}") or _by_q.get(_q['q'])
+        if _d:
+            _q.update({k:_d[k] for k in ('hq','hopts','expl','hexpl') if _d.get(k)})
 for _k in CARDS_EN: SIMPLE_EN[_k]+=CARDS_EN[_k]; SIMPLE_HI[_k]+=CARDS_HI[_k]
 HI_BODIES.update(SIMPLE_HI)
 HI_TITLES['pyq']='📜 पिछले वर्षों के मूल प्रश्नपत्र (CBSE)'
@@ -75,7 +95,7 @@ def md_table(title):
 # Session pages + final answer keys are on ctet.nic.in; paper zips are the
 # download links published on those official pages.
 PYQ_HTML="""<h2>Previous Year Papers — Original CBSE, Interactive</h2>
-<p><b>Original questions extracted from the official CBSE booklets</b> (ctet.nic.in): CDP Q1–30 + Social Science Q31–90 + <b>Assamese Language-I Q91–120</b> + <b>English Language-II Q121–150</b> = 150 questions, option order exactly as printed. Tap an option for instant right/wrong from the <b>official final answer key</b>. Use the 150-minute timer like the real exam. <b>⭐ Sample Test</b> is a pattern paper: 75 repeated-pattern original questions + 75 new questions in the same style, with explanations.</p>
+<p><b>Original questions extracted from the official CBSE booklets</b> (ctet.nic.in): CDP Q1–30 + Social Science Q31–90 + <b>Assamese Language-I Q91–120</b> + <b>English Language-II Q121–150</b> = 150 questions, option order exactly as printed. Tap an option for instant right/wrong from the <b>official final answer key</b>. Use the 150-minute timer like the real exam. <b>⭐ Sample Test</b> is a pattern paper: 75 repeated-pattern original questions + 75 new questions in the same style, with explanations. <b>हिंदी:</b> CDP/SST Hindi is the original booklet Hindi (OCR from PDF); Assamese/English Hindi is meaning help. Tap answer for explanation + remember note in English/Hindi. Use ☰ Questions: English+Hindi toggle.</p>
 <div id='pyqList'></div>
 <details><summary>⬇ Original PDF booklets &amp; answer keys (official ctet.nic.in)</summary>
 <p><a class="dl" href="https://ctet.nic.in/question-paper-feb-2026/" target="_blank" rel="noopener">Feb 2026 papers page</a>
@@ -234,15 +254,17 @@ function renderPYQ(){{
  <div class="chips">${{secs.map(x=>`<button class="chip ${{x==pyqSec?'on':''}}" onclick="pyqSec='${{x}}';renderPYQ()">${{x}}</button>`).join('')}}</div>`;
  el.innerHTML=h;
  p.questions.filter(q=>pyqSec=='All'||q.sec==pyqSec).forEach(q=>{{
-  const d=document.createElement('div');d.className='q';d.dataset.search=(q.q+' '+q.sec+' q'+q.n).toLowerCase();
-  const done=q.n in a;const ok=done&&q.ans.includes(a[q.n]);
-  const keyTxt=q.key=='Z'?'Official key: Z — all options accepted':(q.ans.length>1?'Official key accepts: '+q.ans.map(i=>'('+(i+1)+')').join(' and '):'Correct answer: ('+(q.ans[0]+1)+')');
+  const d=document.createElement('div');d.className='q';d.dataset.search=(q.q+' '+(q.hq||'')+' '+q.sec+' q'+q.n).toLowerCase();
+  const done=q.n in a;const ok=done&&q.ans.includes(a[q.n]);const L=lang();const isAs=q.sec=='Assamese L1';
+  const keyTxt=q.key=='Z'?'Official key: Z — all options accepted':(q.ans.length>1?'Official key accepts: '+q.ans.map(i=>'('+(i+1)+')').join(' and '):'Correct answer: ('+(q.ans[0]+1)+') '+(L=='hi'&&q.hopts?esc(q.hopts[q.ans[0]]):esc(q.opts[q.ans[0]])));
+  const qHtml=(isAs||L!='hi'?`<h4>${{q.n}}. ${{esc(q.q)}}</h4>`:'')+(L!='en'&&q.hq?`<h4 class="hindi">हिंदी: ${{esc(q.hq)}}</h4>`:'');
   d.innerHTML=(q.passage?`<details class="passage" open><summary>📖 Passage (Q${{q.passageFrom}}–${{q.passageTo}})</summary><p>${{esc(q.passage)}}</p></details>`:'')+
-   `<div class="cat">${{q.sec}} • Q${{q.n}}${{q.src?' • '+esc(q.src):''}}</div><h4>${{q.n}}. ${{esc(q.q)}}</h4>
-    <button class="listen" onclick="speakPYQ(${{q.n}},this)">🔊 Listen question</button>`+
+   `<div class="cat">${{q.sec}} • Q${{q.n}}${{q.src?' • '+esc(q.src):''}}</div>`+qHtml+
+   `<button class="listen" onclick="speakPYQ(${{q.n}},this)">🔊 Listen question</button>`+
    q.opts.map((o,i)=>{{let cls='';if(done){{if(q.ans.includes(i))cls='correct';else if(i==a[q.n])cls='wrong'}}
-     return `<button class="opt ${{cls}}" onclick="answerPYQ(${{q.n}},${{i}})">(${{i+1}}) ${{esc(o)}}</button>`}}).join('')+
-   `<div class="expl ${{done?'show':''}}"><b>${{done?(ok?'✅ Correct!':'❌ Wrong')+' — '+keyTxt:''}}</b>${{done&&q.expl?'<br>'+esc(q.expl):''}}</div>`;
+     const en=(isAs||L!='hi')?esc(o):'';const hi=(L!='en'&&q.hopts)?`<span class="hindi">${{esc(q.hopts[i])}}</span>`:'';
+     return `<button class="opt ${{cls}}" onclick="answerPYQ(${{q.n}},${{i}})">(${{i+1}}) ${{en}}${{en&&hi?'<br>':''}}${{hi}}</button>`}}).join('')+
+   `<div class="expl ${{done?'show':''}}"><b>${{done?(ok?'✅ Correct!':'❌ Wrong')+' — '+keyTxt:''}}</b>${{done&&q.expl?'<br>📌 '+esc(q.expl):''}}${{done&&q.hexpl?'<br><span class="hindi">हिंदी: '+esc(q.hexpl)+'</span>':''}}${{done?'<br><button class="listen" onclick="speakPYQExpl('+q.n+',this)">🔊 Listen explanation</button>':''}}</div>`;
   el.appendChild(d);
  }});
 }}
@@ -256,14 +278,21 @@ function toggleTimer(){{if(pyqTimer.running){{clearInterval(pyqTimer.int);pyqTim
  const b=document.getElementById('timerbtn');if(b)b.textContent=pyqTimer.running?'⏸ Pause timer':'▶ Start 150-min timer'}}
 function resetTimer(){{clearInterval(pyqTimer.int);pyqTimer={{left:150*60,running:false,int:null,paper:pyqPaper}}}}
 function speakPYQ(n,btn){{const p=pyqCur();const q=p.questions.find(x=>x.n==n);if(!q)return;
- const lang=q.sec=='Assamese L1'?'as-IN':'en-IN';
- speakParts([{{text:'Question '+q.n+'. '+q.q+' Options: '+q.opts.map((o,i)=>'('+(i+1)+') '+o).join('. '),lang:lang}}],btn?btn.closest('.q'):null)}}
+ const L=lang(),parts=[],isAs=q.sec=='Assamese L1';
+ if(isAs||L!='hi')parts.push({{text:'Question '+q.n+'. '+q.q+' Options: '+q.opts.map((o,i)=>'('+(i+1)+') '+o).join('. '),lang:isAs?'as-IN':'en-IN'}});
+ if(L!='en'&&q.hq)parts.push({{text:'प्रश्न '+q.n+'। '+q.hq+' विकल्प: '+(q.hopts||[]).map((o,i)=>'('+(i+1)+') '+o).join('। '),lang:'hi-IN'}});
+ speakParts(parts,btn?btn.closest('.q'):null)}}
+function speakPYQExpl(n,btn){{const p=pyqCur();const q=p.questions.find(x=>x.n==n);if(!q)return;
+ const L=lang(),parts=[];
+ if(L!='hi'&&q.expl)parts.push({{text:'Correct answer: ('+(q.ans[0]+1)+') '+q.opts[q.ans[0]]+'. '+q.expl,lang:'en-IN'}});
+ if(L!='en'&&q.hexpl)parts.push({{text:'सही उत्तर: ('+(q.ans[0]+1)+') '+((q.hopts||q.opts)[q.ans[0]])+'। '+q.hexpl,lang:'hi-IN'}});
+ speakParts(parts,btn?btn.closest('.q'):null)}}
 
 function progress(){{const read=document.querySelectorAll('.readbox:checked').length;const total=9+100;const done=read+Object.keys(answered).length;
  document.getElementById('prog').style.width=(done/total*100)+'%';
  document.getElementById('progtxt').textContent=`Progress: ${{read}}/8 chapters read • ${{Object.keys(answered).length}}/100 MCQs • Score ${{correct}}`;
  localStorage.setItem('ctet-progress-v4',JSON.stringify({{answered,correct,pyqAnswered,read:[...document.querySelectorAll('.readbox:checked')].map(x=>x.dataset.ch)}}))}}
-document.getElementById('lang').onchange=()=>{{stopTTS();render()}};
+document.getElementById('lang').onchange=()=>{{stopTTS();render();renderPYQ()}};
 document.getElementById('theme').onclick=e=>{{document.body.classList.toggle('dark');e.target.textContent=document.body.classList.contains('dark')?'☀️ Light':'🌙 Dark';localStorage.setItem('ctet-theme',document.body.classList.contains('dark')?'dark':'light')}};
 if(localStorage.getItem('ctet-theme')=='dark'){{document.body.classList.add('dark');document.getElementById('theme').textContent='☀️ Light'}}
 try{{const s=JSON.parse(localStorage.getItem('ctet-progress-v4')||localStorage.getItem('ctet-progress-v3')||'{{}}');answered=s.answered||{{}};correct=s.correct||0;pyqAnswered=s.pyqAnswered||{{}};(s.read||[]).forEach(c=>{{const b=document.querySelector(`.readbox[data-ch="${{c}}"]`);if(b)b.checked=true}})}}catch(e){{}}
