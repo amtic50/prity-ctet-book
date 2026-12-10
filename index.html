@@ -3,21 +3,24 @@
 <style>
 :root{--bg:#f7f5ef;--card:#fff;--tx:#1d2433;--mut:#5b6474;--acc:#6d28d9;--ok:#15803d;--bad:#dc2626;--bd:#e3ded2}
 body.dark{--bg:#12141c;--card:#1c1f2b;--tx:#eef0f6;--mut:#a7adbd;--bd:#333849}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.55}
-header{position:sticky;top:0;z-index:9;background:var(--card);border-bottom:1px solid var(--bd);padding:10px 14px}
-header h1{font-size:19px;margin:0}header p{margin:2px 0 8px;color:var(--mut);font-size:13px}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;font-size:17px}
+header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--bd);padding:6px 10px 0}
+header h1{font-size:16px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}header p{margin:0;color:var(--mut);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bar{display:flex;gap:8px;flex-wrap:wrap}input[type=search]{flex:1;min-width:150px;padding:9px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx)}
 button,select{padding:9px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx);cursor:pointer}
-#progwrap{height:8px;background:var(--bd);border-radius:99px;margin-top:8px}#prog{height:8px;width:0;background:var(--acc);border-radius:99px;transition:.3s}
-.layout{display:flex;max-width:1180px;margin:auto}nav{width:230px;flex:none;padding:16px;position:sticky;top:118px;height:calc(100vh - 118px);overflow:auto}
+#tools{display:none;padding:8px 0}#tools.open{display:block}
+#toolsbtn{flex:none;min-height:36px;padding:6px 10px;font-size:15px}
+#progwrap{height:4px;background:var(--bd);margin:6px -10px 0}#prog{height:4px;width:0;background:var(--acc);transition:.3s}
+.layout{display:flex;max-width:1180px;margin:auto}nav{width:230px;flex:none;padding:16px;position:sticky;top:52px;height:calc(100vh - 52px);overflow:auto}
 nav a{display:block;padding:9px 10px;color:var(--tx);text-decoration:none;border-radius:9px}nav a:hover,nav a.on{background:var(--card)}
 main{flex:1;padding:16px;min-width:0}.chapter{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:18px;margin-bottom:18px}
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td{border:1px solid var(--bd);padding:8px;vertical-align:top}tr:first-child td{font-weight:700}
 .done{float:right;font-size:13px;color:var(--mut)}
 [hidden]{display:none!important}
-.hrow{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.htitle{min-width:0;flex:1}
 #studylang{display:flex;flex:none;border:1px solid var(--bd);border-radius:99px;overflow:hidden}
-#studylang button{border:0;border-radius:0;padding:10px 16px;font-weight:700;font-size:15px;min-height:44px}
+#studylang button{border:0;border-radius:0;padding:6px 12px;font-weight:700;font-size:14px;min-height:36px}
 #studylang button.on{background:var(--acc);color:#fff}
 .chips{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.chip.on{background:var(--acc);color:#fff}
 .q{border:1px solid var(--bd);border-radius:14px;padding:14px;margin:12px 0}.q h4{margin:0 0 4px}.cat{color:var(--acc);font-size:12px;font-weight:700;text-transform:uppercase}
@@ -26,22 +29,26 @@ main{flex:1;padding:16px;min-width:0}.chapter{background:var(--card);border:1px 
 body.dark .opt.correct{background:#14532d;color:#dcfce7}body.dark .opt.wrong{background:#7f1d1d;color:#fee2e2}
 .expl{display:none;background:var(--bg);border-radius:10px;padding:10px;margin-top:9px}.expl.show{display:block}
 #score{font-weight:700;font-size:17px}
-.listen{min-height:48px;padding:12px 16px;font-size:16px;font-weight:600;margin:8px 0;border-radius:12px}
+.listen{min-height:44px;padding:10px 14px;font-size:15px;font-weight:600;margin:8px 0;border-radius:12px}
 .listen:active{background:var(--acc);color:#fff}
 .speaking{outline:3px solid var(--acc);outline-offset:2px}
-#ttsbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
-#ttsbar button,#ttsbar select{min-height:48px;padding:12px 16px;font-size:16px;font-weight:600}
-#ttsstatus{color:var(--mut);font-size:13px}
-@media(max-width:760px){nav{position:fixed;left:0;right:0;top:auto;bottom:0;width:auto;height:auto;display:flex;overflow-x:auto;background:var(--card);border-top:1px solid var(--bd);padding:6px;z-index:9}nav a{white-space:nowrap;font-size:13px}main{padding:10px 10px 70px}}
+#ttsbar{position:fixed;left:50%;transform:translate(-50%,140%);bottom:calc(52px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;align-items:center;max-width:calc(100vw - 16px);padding:6px 8px;background:var(--card);border:1px solid var(--bd);border-radius:99px;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .25s}
+body.tts-on #ttsbar{transform:translate(-50%,0)}
+#ttsbar button{min-height:40px;min-width:44px;padding:8px 12px;font-size:16px;font-weight:700;border-radius:99px}
+#ttsbar select{min-height:40px;padding:6px;font-size:14px;border-radius:99px}
+#ttsstatus{color:var(--mut);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34vw}
+@media(max-width:760px){body{font-size:17.5px}header p{display:none}nav{position:fixed;left:0;right:0;top:auto;bottom:0;width:auto;height:auto;display:flex;overflow-x:auto;background:var(--card);border-top:1px solid var(--bd);padding:4px 4px calc(4px + env(safe-area-inset-bottom));z-index:20;scrollbar-width:none}nav a{white-space:nowrap;font-size:12.5px;padding:7px 8px}main{padding:8px 8px 64px}body.tts-on main{padding-bottom:128px}.chapter{padding:14px 12px;margin-bottom:12px;border-radius:12px}table{font-size:15px}.q{padding:12px}.opt{padding:12px;font-size:16px}}
 </style></head><body>
-<header><div class="hrow"><div><h1>📚 Prity CTET Fast-Track Book</h1><p><span class="i18n-en">Paper-II Social Science • Exam Sun 13 Dec 2026 • English + Hindi questions • 100 MCQs</span><span class="i18n-hi" hidden>पेपर-II सामाजिक विज्ञान • परीक्षा रविवार 13 दिसंबर 2026 • अंग्रेज़ी + हिंदी प्रश्न • 100 प्रश्न</span></p></div>
-<div id="studylang" role="group" aria-label="Study material language"><button id="sl-en" onclick="setStudyLang('en')">English</button><button id="sl-hi" onclick="setStudyLang('hi')">हिंदी</button></div></div>
-<div class="bar"><input type="search" id="search" placeholder="Search chapters & questions…">
+<header><div class="hrow"><div class="htitle"><h1>📚 Prity CTET Book</h1><p><span class="i18n-en">Paper-II Social Science • Exam Sun 13 Dec 2026 • 100 MCQs + PYQ</span><span class="i18n-hi" hidden>पेपर-II सामाजिक विज्ञान • परीक्षा रविवार 13 दिसंबर 2026</span></p></div>
+<div id="studylang" role="group" aria-label="Study material language"><button id="sl-en" onclick="setStudyLang('en')">English</button><button id="sl-hi" onclick="setStudyLang('hi')">हिंदी</button></div>
+<button id="toolsbtn" aria-label="Search and settings" onclick="document.getElementById('tools').classList.toggle('open')">☰</button></div>
+<div id="tools"><div class="bar"><input type="search" id="search" placeholder="Search chapters & questions…">
 <select id="lang" aria-label="Question language"><option value="both">Questions: English + Hindi</option><option value="en">Questions: English only</option><option value="hi">Questions: Hindi only</option></select>
-<button id="theme">🌙 Dark</button></div>
-<div id="ttsbar"><button id="ttstoggle" onclick="toggleTTS()">▶ Play / ⏸ Pause</button><button onclick="stopTTS()">⏹ Stop</button>
-<label>Speed <select id="ttsspeed"><option value="0.8">0.8× slow</option><option value="0.95" selected>0.95× normal</option><option value="1.15">1.15× fast</option></select></label>
-<span id="ttsstatus">🔊 Tap Listen on a chapter or question to hear it</span></div><div id="progwrap"><div id="prog"></div></div><small id="progtxt"></small></header>
+<button id="theme">🌙 Dark</button></div><small id="progtxt"></small></div>
+<div id="progwrap"><div id="prog"></div></div></header>
+<div id="ttsbar"><button id="ttstoggle" aria-label="Play or pause" onclick="toggleTTS()">⏸</button><button aria-label="Stop" onclick="stopTTS()">⏹</button>
+<select id="ttsspeed" aria-label="Speech speed"><option value="0.8">0.8×</option><option value="0.95" selected>0.95×</option><option value="1.15">1.15×</option></select>
+<span id="ttsstatus">🔊 Speaking…</span></div>
 <div class="layout"><nav><a href="#plan" data-ch="plan"><span class="i18n-en">📅 2-Day Plan & Pattern</span><span class="i18n-hi" hidden>📅 2 दिन की योजना और पैटर्न</span></a><a href="#constitution" data-ch="constitution"><span class="i18n-en">🏛️ Constitution</span><span class="i18n-hi" hidden>🏛️ संविधान</span></a><a href="#history" data-ch="history"><span class="i18n-en">📜 History Timeline</span><span class="i18n-hi" hidden>📜 इतिहास समय-रेखा</span></a><a href="#geography" data-ch="geography"><span class="i18n-en">🌍 Geography</span><span class="i18n-hi" hidden>🌍 भूगोल</span></a><a href="#cdp" data-ch="cdp"><span class="i18n-en">🧒 CDP Theories</span><span class="i18n-hi" hidden>🧒 बाल विकास (CDP)</span></a><a href="#pedagogy" data-ch="pedagogy"><span class="i18n-en">🎓 Pedagogy & Languages</span><span class="i18n-hi" hidden>🎓 शिक्षाशास्त्र और भाषाएँ</span></a><a href="#practice" data-ch="practice"><span class="i18n-en">✍️ Practice 100 MCQs</span><span class="i18n-hi" hidden>✍️ अभ्यास 100 प्रश्न</span></a><a href="#pyq" data-ch="pyq"><span class="i18n-en">📜 Previous Year Papers</span><span class="i18n-hi" hidden>📜 पिछले वर्षों के प्रश्नपत्र</span></a><a href="#checklist" data-ch="checklist"><span class="i18n-en">✅ Checklist & Hall Tips</span><span class="i18n-hi" hidden>✅ चेकलिस्ट और हॉल टिप्स</span></a></nav><main><section id="plan" class="chapter"><label class="done"><input type="checkbox" class="readbox" data-ch="plan"> <span class="i18n-en">Mark chapter read</span><span class="i18n-hi" hidden>अध्याय पढ़ा हुआ चिह्नित करें</span></label><button class="listen listen-ch" onclick="speakChapter('plan',this)">🔊 Listen chapter</button><div class="study-en">
  <h2>Exam Pattern — 150 Q, 150 min, no negative marking</h2>
  <div class="tw"><table><tr><td>Section</td><td>Q</td><td>Split</td></tr><tr><td>Child Development &amp; Pedagogy</td><td>30</td><td>Development 15 + Inclusive 5 + Learning 10</td></tr><tr><td>Language I Assamese</td><td>30</td><td>Comprehension 15 + Pedagogy 15</td></tr><tr><td>Language II English</td><td>30</td><td>Comprehension 15 + Pedagogy 15</td></tr><tr><td>Social Science</td><td>60</td><td>Content 40 + Pedagogy 20</td></tr><tr><td>Total</td><td>150</td><td>Qualifying generally 60% = 90</td></tr></table></div>
@@ -153,6 +160,9 @@ document.getElementById('lang').addEventListener('change',()=>renderPYQ());
 // ---- Text-to-speech (browser speechSynthesis, no API key) ----
 let ttsQueue=[],ttsToken=0,ttsEl=null,ttsKeepAlive=null;
 function ttsStatus(s){const e=document.getElementById('ttsstatus');if(e)e.textContent=s}
+function showTTSBar(on){document.body.classList.toggle('tts-on',!!on);
+ const b=document.getElementById('ttstoggle');
+ if(b)b.textContent=('speechSynthesis' in window&&speechSynthesis.paused)?'▶':'⏸'}
 const voiceCache={};
 function voiceScore(v,code){const n=(v.name||'').toLowerCase(),l=(v.lang||'').toLowerCase().replace('_','-');
  let sc=0;
@@ -186,13 +196,13 @@ function speakParts(parts,el){
  parts.forEach(p=>chunkText(p.text,p.lang).forEach(c=>ttsQueue.push({text:c,lang:p.lang})));
  if(parts.some(p=>p.lang=='hi-IN')&&!pickVoice('hi-IN'))missingHi=true;
  clearHighlight();ttsEl=el;if(el)el.classList.add('speaking');
- ttsStatus(missingHi?'🔊 Speaking… (Hindi voice not found on this device, using default voice)':'🔊 Speaking…');
- startKeepAlive();speakNext(token)}
+ ttsStatus(missingHi?'🔊 Speaking… (Hindi voice not found, default voice)':'🔊 Speaking…');
+ showTTSBar(true);startKeepAlive();speakNext(token)}
 function startKeepAlive(){stopKeepAlive();
  ttsKeepAlive=setInterval(()=>{if('speechSynthesis' in window&&speechSynthesis.speaking&&!speechSynthesis.paused)speechSynthesis.resume()},5000)}
 function stopKeepAlive(){if(ttsKeepAlive){clearInterval(ttsKeepAlive);ttsKeepAlive=null}}
 function speakNext(token){if(token!=ttsToken)return;
- if(!ttsQueue.length){stopKeepAlive();clearHighlight();ttsStatus(studyLang=='hi'?'✅ सुनना पूरा हुआ':'✅ Finished listening');return}
+ if(!ttsQueue.length){stopKeepAlive();clearHighlight();ttsStatus(studyLang=='hi'?'✅ सुनना पूरा हुआ':'✅ Finished listening');setTimeout(()=>{if(token==ttsToken)showTTSBar(false)},1200);return}
  const item=ttsQueue.shift(),u=new SpeechSynthesisUtterance(item.text);
  u.lang=item.lang;u.pitch=1;u.volume=1;
  u.rate=parseFloat(document.getElementById('ttsspeed').value)||0.95;
@@ -202,11 +212,11 @@ function speakNext(token){if(token!=ttsToken)return;
  speechSynthesis.speak(u)}
 function stopTTS(silent){ttsToken++;ttsQueue=[];stopKeepAlive();
  if('speechSynthesis' in window)speechSynthesis.cancel();
- clearHighlight();if(!silent)ttsStatus('⏹ Stopped')}
+ clearHighlight();showTTSBar(false);if(!silent)ttsStatus('⏹ Stopped')}
 function toggleTTS(){if(!('speechSynthesis' in window)){ttsStatus('🔇 Text-to-speech not supported on this browser');return}
- if(speechSynthesis.speaking&&!speechSynthesis.paused){speechSynthesis.pause();ttsStatus('⏸ Paused — tap Play/Pause to resume')}
- else if(speechSynthesis.paused){speechSynthesis.resume();ttsStatus('🔊 Speaking…')}
- else ttsStatus('🔊 Tap Listen on a chapter or question first')}
+ if(speechSynthesis.speaking&&!speechSynthesis.paused){speechSynthesis.pause();ttsStatus('⏸ Paused');showTTSBar(true)}
+ else if(speechSynthesis.paused){speechSynthesis.resume();ttsStatus('🔊 Speaking…');showTTSBar(true)}
+ else showTTSBar(false)}
 function speakChapter(id,btn){const sec=document.getElementById(id);if(!sec)return;
  if(id=='pyq'){speakParts([studyLang=='hi'?{text:'पिछले वर्षों के प्रश्न। सत्र चुनें, उत्तर चुनें, फिर व्याख्या सुनें।',lang:'hi-IN'}:{text:'Previous year questions. Choose a session, tap an answer, then listen to the explanation.',lang:'en-IN'}],sec);return}
  if(id=='practice'){speakParts([studyLang=='hi'
