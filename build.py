@@ -75,7 +75,7 @@ def md_table(title):
 # Session pages + final answer keys are on ctet.nic.in; paper zips are the
 # download links published on those official pages.
 PYQ_HTML="""<h2>Previous Year Papers — Original CBSE, Interactive</h2>
-<p><b>Original questions extracted from the official CBSE booklets</b> (ctet.nic.in): CDP Q1–30 + Social Science Q31–90 + <b>Assamese Language-I Q91–120</b> + <b>English Language-II Q121–150</b> = 150 questions, option order exactly as printed. Tap an option for instant right/wrong from the <b>official final answer key</b>. Use the 150-minute timer like the real exam.</p>
+<p><b>Original questions extracted from the official CBSE booklets</b> (ctet.nic.in): CDP Q1–30 + Social Science Q31–90 + <b>Assamese Language-I Q91–120</b> + <b>English Language-II Q121–150</b> = 150 questions, option order exactly as printed. Tap an option for instant right/wrong from the <b>official final answer key</b>. Use the 150-minute timer like the real exam. <b>⭐ Sample Test</b> is a pattern paper: 75 repeated-pattern original questions + 75 new questions in the same style, with explanations.</p>
 <div id='pyqList'></div>
 <details><summary>⬇ Original PDF booklets &amp; answer keys (official ctet.nic.in)</summary>
 <p><a class="dl" href="https://ctet.nic.in/question-paper-feb-2026/" target="_blank" rel="noopener">Feb 2026 papers page</a>
@@ -238,11 +238,11 @@ function renderPYQ(){{
   const done=q.n in a;const ok=done&&q.ans.includes(a[q.n]);
   const keyTxt=q.key=='Z'?'Official key: Z — all options accepted':(q.ans.length>1?'Official key accepts: '+q.ans.map(i=>'('+(i+1)+')').join(' and '):'Correct answer: ('+(q.ans[0]+1)+')');
   d.innerHTML=(q.passage?`<details class="passage" open><summary>📖 Passage (Q${{q.passageFrom}}–${{q.passageTo}})</summary><p>${{esc(q.passage)}}</p></details>`:'')+
-   `<div class="cat">${{q.sec}} • Q${{q.n}}</div><h4>${{q.n}}. ${{esc(q.q)}}</h4>
+   `<div class="cat">${{q.sec}} • Q${{q.n}}${{q.src?' • '+esc(q.src):''}}</div><h4>${{q.n}}. ${{esc(q.q)}}</h4>
     <button class="listen" onclick="speakPYQ(${{q.n}},this)">🔊 Listen question</button>`+
    q.opts.map((o,i)=>{{let cls='';if(done){{if(q.ans.includes(i))cls='correct';else if(i==a[q.n])cls='wrong'}}
      return `<button class="opt ${{cls}}" onclick="answerPYQ(${{q.n}},${{i}})">(${{i+1}}) ${{esc(o)}}</button>`}}).join('')+
-   `<div class="expl ${{done?'show':''}}"><b>${{done?(ok?'✅ Correct!':'❌ Wrong')+' — '+keyTxt:''}}</b></div>`;
+   `<div class="expl ${{done?'show':''}}"><b>${{done?(ok?'✅ Correct!':'❌ Wrong')+' — '+keyTxt:''}}</b>${{done&&q.expl?'<br>'+esc(q.expl):''}}</div>`;
   el.appendChild(d);
  }});
 }}
