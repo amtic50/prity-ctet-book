@@ -28,8 +28,10 @@ for _p in [p for p in PAPERS if p['id']=='sample']:
 # 12 Dec 2026 Paper-II (Shift 1, booklet E7) — UNOFFICIAL memory/photo-based
 # paper added 12 Dec 2026 for next-day revision. Official CBSE paper/key not
 # released yet. CDP 30 + SST 60 + English L2 30 = 120 questions; Assamese L1
-# Q91-120 not available from any verified source yet, so it is NOT included.
-# English passage text for Q136-150 was not in the source. Sources:
+# Q91-120 not available from any verified source yet, so it is NOT included
+# (the E6 PDF Amit supplied is the Hindi Language-I variant, not Assamese).
+# English passages for Q136-143 and Q144-150 transcribed 12 Dec 2026 from
+# that E6 booklet PDF (booklet pp.70-72). Sources:
 # rajasthanexam.org E7 transcription (SST/English/CDP Q21-30), Basic Shiksha
 # Khabar + booklet photos (CDP), Testbook unofficial key cross-check (SST/Eng).
 _dec12_qs=[]
@@ -40,7 +42,7 @@ assert len(_dec12_qs)==120, len(_dec12_qs)
 assert all(len(q['opts'])==4 and len(q['hopts'])==4 for q in _dec12_qs)
 PAPERS.insert(0,{'id':'dec12-2026','label':'🆕 12 Dec 2026 Paper-II — Unofficial (120 Q)',
  'set':'E7 (DET-26-II)','date':'12 Dec 2026',
- 'note':'⚠️ UNOFFICIAL memory/photo-based paper (12 Dec 2026, Shift 1, booklet E7) — official CBSE paper/key not released yet, answers may change. Included: CDP Q1–30 + Social Science Q31–90 + English L2 Q121–150 = 120 questions. Assamese L1 Q91–120 not available yet. English passage text for Q136–150 was not in the source, so those are for answer-pattern revision only. CDP Q30 answer is disputed between sources.',
+ 'note':'⚠️ UNOFFICIAL memory/photo-based paper (12 Dec 2026, Shift 1, booklet E7) — official CBSE paper/key not released yet, answers may change. Included: CDP Q1–30 + Social Science Q31–90 + English L2 Q121–150 = 120 questions. Assamese L1 Q91–120 not available yet. English passages for Q136–150 are included from the booklet photos. CDP Q30 answer is disputed between sources.',
  'questions':_dec12_qs})
 for _k in CARDS_EN: SIMPLE_EN[_k]+=CARDS_EN[_k]; SIMPLE_HI[_k]+=CARDS_HI[_k]
 HI_BODIES.update(SIMPLE_HI)
@@ -112,7 +114,7 @@ def md_table(title):
 # Session pages + final answer keys are on ctet.nic.in; paper zips are the
 # download links published on those official pages.
 PYQ_HTML="""<h2>Previous Year Papers + 🆕 12 Dec 2026 Paper, Interactive</h2>
-<p><b>🆕 12 Dec 2026 Paper-II (Shift 1, booklet E7) — UNOFFICIAL memory/photo-based, 120 questions:</b> CDP Q1–30 + Social Science Q31–90 + English L2 Q121–150, with unofficial answers + explanations (English/Hindi). Official CBSE paper/key not released yet. <b>Assamese L1 Q91–120 is not available yet</b> and English passage text for Q136–150 was not in the source. It opens first below for tonight's revision.</p>
+<p><b>🆕 12 Dec 2026 Paper-II (Shift 1, booklet E7) — UNOFFICIAL memory/photo-based, 120 questions:</b> CDP Q1–30 + Social Science Q31–90 + English L2 Q121–150, with unofficial answers + explanations (English/Hindi). Official CBSE paper/key not released yet. <b>Assamese L1 Q91–120 is not available yet</b> and English passages for Q136–150 are included. It opens first below for tonight's revision.</p>
 <p><b>Original questions extracted from the official CBSE booklets</b> (ctet.nic.in): CDP Q1–30 + Social Science Q31–90 + <b>Assamese Language-I Q91–120</b> + <b>English Language-II Q121–150</b> = 150 questions, option order exactly as printed. Tap an option for instant right/wrong from the <b>official final answer key</b>. Use the 150-minute timer like the real exam. <b>⭐ Sample Test</b> is a pattern paper: 75 repeated-pattern original questions + 75 new questions in the same style, with explanations. <b>हिंदी:</b> CDP/SST Hindi is the original booklet Hindi (OCR from PDF); Assamese/English Hindi is meaning help. Tap answer for explanation + remember note in English/Hindi. Use ☰ Questions: English+Hindi toggle.</p>
 <div id='pyqList'></div>
 <details><summary>⬇ Original PDF booklets &amp; answer keys (official ctet.nic.in)</summary>
@@ -406,4 +408,4 @@ setStudyLang(studyLang,true);
 render();renderPYQ();progress();
 </script></body></html>"""
 open('index.html','w').write(page)
-open('README.md','w').write("# Prity CTET Fast-Track Book\n\nInteractive CTET Paper-II Social Science book: Hindi/English revision, 100 balanced practice MCQs, Previous Year Papers tab: 🆕 12 Dec 2026 Paper-II Shift-1 booklet E7 UNOFFICIAL memory/photo-based paper (120 Q: CDP 30 + SST 60 + English L2 30; Assamese L1 Q91-120 not available yet; English Q136-150 passage text not in source) with unofficial answers/explanations, plus original CBSE Paper-II questions extracted/OCR'd from official ctet.nic.in booklets (Feb 2026 Set W, Dec 2024 Set D, July 2024 Set I; CDP+SST+Assamese L1+English L2 = 150 each) with official final answer keys, 150-minute timer, text-to-speech.\n\nLive: https://amtic50.github.io/prity-ctet-book/\n")
+open('README.md','w').write("# Prity CTET Fast-Track Book\n\nInteractive CTET Paper-II Social Science book: Hindi/English revision, 100 balanced practice MCQs, Previous Year Papers tab: 🆕 12 Dec 2026 Paper-II Shift-1 booklet E7 UNOFFICIAL memory/photo-based paper (120 Q: CDP 30 + SST 60 + English L2 30; Assamese L1 Q91-120 not available yet; English Q136-150 passages included from booklet photos) with unofficial answers/explanations, plus original CBSE Paper-II questions extracted/OCR'd from official ctet.nic.in booklets (Feb 2026 Set W, Dec 2024 Set D, July 2024 Set I; CDP+SST+Assamese L1+English L2 = 150 each) with official final answer keys, 150-minute timer, text-to-speech.\n\nLive: https://amtic50.github.io/prity-ctet-book/\n")
