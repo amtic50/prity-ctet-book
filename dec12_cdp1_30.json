@@ -1,0 +1,722 @@
+[
+  {
+    "n": 1,
+    "sec": "CDP",
+    "q": "Students find it easier to learn the concepts which are",
+    "opts": [
+      "presented as disconnected chunks of information",
+      "abstract and much beyond their level of comprehension",
+      "consistent with their existing knowledge",
+      "disparate to their culture and context"
+    ],
+    "hq": "छात्रों को उन अवधारणाओं को सीखना आसान लगता है, जो",
+    "hopts": [
+      "जानकारी के अलग-अलग हिस्सों के रूप में प्रस्तुत किए गए होते हैं",
+      "अमूर्त और उनकी समझ के स्तर से बहुत दूर होते हैं",
+      "उनके मौजूदा ज्ञान के अनुरूप होते हैं",
+      "उनकी संस्कृति और संदर्भ से भिन्न होते हैं"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "C",
+    "expl": "Unofficial key: option (3). New concepts are learnt easily when they connect with what learners already know.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। नई अवधारणाएँ तब आसानी से सीखी जाती हैं जब वे शिक्षार्थियों के मौजूदा ज्ञान से जुड़ती हैं।"
+  },
+  {
+    "n": 2,
+    "sec": "CDP",
+    "q": "Children are likely to develop deeper understanding when they",
+    "opts": [
+      "actively inquire and reflect on their ideas",
+      "receive explicit explanation of the entire concept before doing a task/an activity",
+      "memorize the relevant textbook explanations",
+      "depend primarily on demonstration by the teacher"
+    ],
+    "hq": "बच्चे गहरी समझ तब बनाते हैं, जब वे",
+    "hopts": [
+      "सक्रिय रूप से अन्वेषण करके अपने विचारों पर मनन करते हैं",
+      "कोई कार्य/गतिविधि करने से पहले संपूर्ण अवधारणा का विस्तृत ज्ञान प्राप्त करते हैं",
+      "पाठ्यपुस्तक में दिए गए प्रासंगिक स्पष्टीकरणों को रटते हैं",
+      "प्राथमिक रूप से शिक्षक द्वारा दिए गए प्रदर्शन पर निर्भर करते हैं"
+    ],
+    "ans": [
+      0
+    ],
+    "key": "A",
+    "expl": "Unofficial key: option (1). Active inquiry and reflection build deeper understanding than memorisation or demonstration alone.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (1)। सक्रिय अन्वेषण और मनन, केवल रटने या प्रदर्शन की तुलना में गहरी समझ बनाते हैं।"
+  },
+  {
+    "n": 3,
+    "sec": "CDP",
+    "q": "How can teachers promote active engagement and participation in a constructivist classroom?",
+    "opts": [
+      "By providing objective paper-pencil assessments every month to measure student's understanding",
+      "By providing lectures and presentations that students can watch at home",
+      "By assigning specific content from the textbook to be memorized and reproduced",
+      "By facilitating group discussions, projects, and hands-on activities that require active participation"
+    ],
+    "hq": "शिक्षक एक संरचनावादी कक्षा में सक्रिय संलग्नता और भागीदारी को कैसे बढ़ावा दे सकते हैं?",
+    "hopts": [
+      "छात्रों की समझ को मापने के लिए हर महीने वस्तुनिष्ठ पेपर-पेंसिल मूल्यांकन देकर",
+      "व्याख्यान और प्रस्तुतियाँ प्रदान करके जिन्हें छात्र घर पर देख सकते हैं",
+      "पाठ्यपुस्तक से विशिष्ट सामग्री को याद करने और पुनःप्रस्तुत करने के लिए निर्दिष्ट करके",
+      "समूह चर्चाओं, परियोजनाओं और सक्रिय भागीदारी की आवश्यकता वाली व्यावहारिक गतिविधियों को सुगम बनाकर"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "D",
+    "expl": "Unofficial key: option (4). Constructivist classrooms engage learners through discussion, projects and hands-on activity.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। संरचनावादी कक्षा में चर्चा, परियोजनाओं और व्यावहारिक गतिविधियों से सक्रिय भागीदारी बढ़ती है।"
+  },
+  {
+    "n": 4,
+    "sec": "CDP",
+    "q": "Assertion (A) : Facilitating small group discussions and working on projects is an effective pedagogical strategy for children in middle school classes.\nReason (R) : Collaborative learning has been shown to be effective in promoting meaningful learning as it provides opportunities for students to share ideas, learn from each other, and develop critical thinking skills.\nChoose the correct option.",
+    "opts": [
+      "Both A and R are false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is true but R is false."
+    ],
+    "hq": "अभिकथन (A) : माध्यमिक कक्षाओं में बच्चों के लिए छोटे समूह की चर्चाओं और परियोजनाओं पर काम करना एक प्रभावी शैक्षणिक रणनीति है।\nकारण (R) : सहयोगी शिक्षण को सार्थक सीखने को बढ़ावा देने में प्रभावी दिखाया गया है, क्योंकि यह छात्रों को विचारों को साझा करने, एक-दूसरे से सीखने और आलोचनात्मक चिंतन कौशल विकसित करने के अवसर प्रदान करता है।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A और R दोनों गलत हैं।",
+      "A और R दोनों सही हैं तथा A की R सही व्याख्या करता है।",
+      "A और R दोनों सही हैं लेकिन A की R सही व्याख्या नहीं करता है।",
+      "A सही है लेकिन R गलत है।"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "B",
+    "expl": "Unofficial key: option (2). Both statements are true and collaborative learning explains why group work is effective.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। दोनों कथन सही हैं और सहयोगी शिक्षण बताता है कि समूह कार्य क्यों प्रभावी है।"
+  },
+  {
+    "n": 5,
+    "sec": "CDP",
+    "q": "Four teachers have different views about the learning of their children in the class. Who has the most appropriate understanding?",
+    "opts": [
+      "Teacher 4 : Children's interaction with family, peers and teachers has an influence on their learning.",
+      "Teacher 1 : Learning depends mainly on child's intelligence.",
+      "Teacher 2 : Learning takes place independently of the child's family and peers.",
+      "Teacher 3 : Society and culture have very little role in shaping what children think and learn."
+    ],
+    "hq": "चार शिक्षकों के अपनी कक्षा में पढ़ रहे बच्चों के सीखने के बारे में अलग-अलग दृष्टिकोण हैं। इनमें से किसकी समझ सबसे उचित है?",
+    "hopts": [
+      "शिक्षक 4 : बच्चों की उनके परिवार, समकक्षी व शिक्षकों के साथ अंतःक्रिया उनके सीखने को प्रभावित करती है।",
+      "शिक्षक 1 : सीखना मुख्यतः बच्चों की बुद्धिमत्ता पर निर्भर करता है।",
+      "शिक्षक 2 : सीखना बच्चों के परिवार व समकक्षी से स्वतंत्र होता है।",
+      "शिक्षक 3 : समाज व संस्कृति का बच्चों के सोचने व सीखने पर बहुत कम प्रभाव पड़ता है।"
+    ],
+    "ans": [
+      0
+    ],
+    "key": "A",
+    "expl": "Unofficial key: option (1). Learning is socially situated; family, peers and teachers all influence it.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (1)। सीखना सामाजिक संदर्भ में होता है; परिवार, समकक्षी और शिक्षक सभी इसे प्रभावित करते हैं।"
+  },
+  {
+    "n": 6,
+    "sec": "CDP",
+    "q": "Identify the most suitable classroom practice which promotes effective problem-solving.",
+    "opts": [
+      "Discouraging students from using previous knowledge",
+      "Helping the students to memorize one fixed procedure for every problem",
+      "Asking the students to break complex tasks into subgoals and explain their reason",
+      "Providing answers to students without justifying the reason"
+    ],
+    "hq": "सबसे उपयुक्त कक्षाई प्रणाली को पहचानें, जो प्रभावी समस्या-समाधान को प्रोत्साहित करेगी।",
+    "hopts": [
+      "विद्यार्थियों को पूर्व-ज्ञान इस्तेमाल करने से हतोत्साहित करना",
+      "विद्यार्थियों को हरेक समस्या का समाधान करने के लिए एक स्थिर रणनीति को स्मरण करने में मदद करना",
+      "विद्यार्थियों को जटिल कार्य को छोटे लक्ष्यों में विभाजित करने को कहना व अपने उत्तर के पीछे का कारण बताना",
+      "बिना कारण बताए विद्यार्थियों को उत्तर प्रदान करना"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "C",
+    "expl": "Unofficial key: option (3). Breaking tasks into subgoals and justifying reasoning promotes effective problem-solving.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। कार्य को छोटे लक्ष्यों में बाँटना और कारण बताना प्रभावी समस्या-समाधान को बढ़ावा देता है।"
+  },
+  {
+    "n": 7,
+    "sec": "CDP",
+    "q": "Misconceptions among students that are now referred to as 'alternative conceptions' are",
+    "opts": [
+      "usually based on naive and intuitive understanding of students",
+      "constructive for learning and should be left unattended",
+      "a rare occurrence among students having average intelligence level",
+      "a result of advanced and higher-order thinking among students"
+    ],
+    "hq": "विद्यार्थियों में भ्रांतियाँ, जिन्हें समकालीन समय में 'वैकल्पिक अवधारणाओं' के रूप में देखा जाता है",
+    "hopts": [
+      "आमतौर पर विद्यार्थियों की निष्कपट और सहज समझ पर आधारित होती हैं",
+      "अधिगम के लिए रचनात्मक होती हैं और उन्हें उपेक्षित छोड़ दिया जाना चाहिए",
+      "औसत बौद्धिक स्तर वाले विद्यार्थियों में बहुत कम देखने को मिलती हैं",
+      "विद्यार्थियों में उन्नत और उच्च-स्तरीय चिंतन का परिणाम होती हैं"
+    ],
+    "ans": [
+      0
+    ],
+    "key": "A",
+    "expl": "Unofficial key: option (1). Alternative conceptions arise from learners' naive, intuitive understanding.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (1)। वैकल्पिक अवधारणाएँ शिक्षार्थियों की निष्कपट और सहज समझ से उत्पन्न होती हैं।"
+  },
+  {
+    "n": 8,
+    "sec": "CDP",
+    "q": "Assertion (A) : It is important to ensure safety, security and sense of belonging among learners.\nReason (R) : Knowing one's own strengths and weaknesses as a learner facilitates learning.\nChoose the correct option.",
+    "opts": [
+      "Both A and R are false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is true but R is false."
+    ],
+    "hq": "अभिकथन (A) : शिक्षार्थियों के बीच सुरक्षा, संरक्षा और अपनेपन की भावना सुनिश्चित करना महत्त्वपूर्ण है।\nकारण (R) : एक शिक्षार्थी के रूप में अपनी ताकत और कमजोरियों को जानने से सीखने में मदद मिलती है।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A और R दोनों गलत हैं।",
+      "A और R दोनों सही हैं तथा A की R सही व्याख्या करता है।",
+      "A और R दोनों सही हैं लेकिन A की R सही व्याख्या नहीं करता है।",
+      "A सही है लेकिन R गलत है।"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "C",
+    "expl": "Unofficial key: option (3). Both are true, but knowing one's strengths and weaknesses does not explain the need for safety and belonging.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। दोनों सही हैं, लेकिन अपनी ताकत-कमजोरियों को जानना सुरक्षा और अपनेपन की आवश्यकता की व्याख्या नहीं करता।"
+  },
+  {
+    "n": 9,
+    "sec": "CDP",
+    "q": "Aiming at sustaining intrinsic motivation among students, a teacher should",
+    "opts": [
+      "reduce students' autonomy",
+      "create fear of failure among students",
+      "emphasize on joy of learning",
+      "propose prize for the highest achiever"
+    ],
+    "hq": "विद्यार्थियों में आंतरिक रूप से अभिप्रेरणा को बनाए रखने के लिए एक शिक्षक को",
+    "hopts": [
+      "विद्यार्थियों की स्वायत्तता को कम करना चाहिए",
+      "विद्यार्थियों में असफलता का भय पैदा करना चाहिए",
+      "सीखने के प्रति आनंद पर जोर देना चाहिए",
+      "सबसे उच्च उपलब्धि हासिल करने वाले विद्यार्थी को पुरस्कृत करना चाहिए"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "C",
+    "expl": "Unofficial key: option (3). Intrinsic motivation is sustained by the joy of learning, not fear or prizes.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। आंतरिक अभिप्रेरणा सीखने के आनंद से बनती है, भय या पुरस्कार से नहीं।"
+  },
+  {
+    "n": 10,
+    "sec": "CDP",
+    "q": "A teacher observes that a child performs poorly in class and examinations but performs very well in the practical activities. What should the teacher conclude?",
+    "opts": [
+      "Practical activities demotivate children from learning.",
+      "The child has no interest in the academic activities.",
+      "Different modes of learning may work differently for learners.",
+      "The child has below average intelligence."
+    ],
+    "hq": "एक शिक्षिका अवलोकन करती है कि एक बच्चा कक्षा एवं परीक्षाओं में खराब प्रदर्शन करता है परन्तु प्रायोगिक गतिविधियों में बहुत बढ़िया करता है। शिक्षिका को क्या निष्कर्ष निकालना चाहिए?",
+    "hopts": [
+      "प्रायोगिक गतिविधियाँ बच्चों को सीखने से हतोत्साहित करती हैं।",
+      "बच्चे की अकादमिक गतिविधि में कोई रुचि नहीं है।",
+      "सीखने के अलग-अलग तरीके अलग-अलग विद्यार्थियों के लिए भिन्न तरह से कार्य कर सकते हैं।",
+      "बच्चे की बुद्धिमत्ता का स्तर औसत से कम है।"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "C",
+    "expl": "Unofficial key: option (3). Learners differ; different modes of learning work differently for different learners.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। शिक्षार्थी भिन्न होते हैं; सीखने के अलग-अलग तरीके अलग-अलग विद्यार्थियों के लिए भिन्न तरह से कार्य करते हैं।"
+  },
+  {
+    "n": 11,
+    "sec": "CDP",
+    "q": "Control over fingers comes after the control over the arm and the hand. This is an example of",
+    "opts": [
+      "proximal development principle",
+      "cephalocaudal principle",
+      "proximodistal principle",
+      "assimilation principle"
+    ],
+    "hq": "उंगलियों पर नियंत्रण, बाहों व हाथों पर नियंत्रण के बाद होता है। यह किसका उदाहरण है?",
+    "hopts": [
+      "समीपस्थ विकास सिद्धांत",
+      "शीर्षगामी सिद्धांत",
+      "समीपदूराभिमुखी सिद्धांत",
+      "समायोजन का सिद्धांत"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "C",
+    "expl": "Unofficial key: option (3). Development proceeds from the centre of the body outward — the proximodistal principle.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। विकास शरीर के केन्द्र से बाहर की ओर होता है — यही समीपदूराभिमुखी सिद्धांत है।"
+  },
+  {
+    "n": 12,
+    "sec": "CDP",
+    "q": "Assertion (A) : Learning can contribute to cognitive development rather than simply occurring after development.\nReason (R) : Meaningful experiences and social interactions facilitate children to develop newer ways of thinking.\nChoose the correct option.",
+    "opts": [
+      "Both A and R are false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is true but R is false."
+    ],
+    "hq": "अभिकथन (A) : सीखना केवल विकास के पश्चात् होने के बजाय संज्ञानात्मक विकास को प्रभावित करता है।\nकारण (R) : अर्थपूर्ण अनुभव व सामाजिक अंतःक्रियाएँ बच्चों को नए तरीकों से सोचने के लिए सुसाध्य करती हैं।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A और R दोनों गलत हैं।",
+      "A और R दोनों सही हैं तथा A की R सही व्याख्या करता है।",
+      "A और R दोनों सही हैं लेकिन A की R सही व्याख्या नहीं करता है।",
+      "A सही है लेकिन R गलत है।"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "B",
+    "expl": "Unofficial key: option (2). Both are true and meaningful experience and social interaction explain how learning drives development.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। दोनों सही हैं और अर्थपूर्ण अनुभव व सामाजिक अंतःक्रिया बताते हैं कि सीखना विकास को कैसे आगे बढ़ाता है।"
+  },
+  {
+    "n": 13,
+    "sec": "CDP",
+    "q": "Which among the following would be regarded as an example of 'nature' in the context of children's learning and development?",
+    "opts": [
+      "Genetic inheritance",
+      "Quality of schooling",
+      "Peer relationship",
+      "Parenting style"
+    ],
+    "hq": "बच्चों के सीखने व विकास के संदर्भ में निम्नलिखित में से कौन-सा 'नैसर्गिकता' का एक उदाहरण है?",
+    "hopts": [
+      "आनुवंशिक विरासत",
+      "विद्यालय की गुणवत्ता",
+      "समकक्षियों के साथ रिश्ता",
+      "पालन-पोषण का प्रकार"
+    ],
+    "ans": [
+      0
+    ],
+    "key": "A",
+    "expl": "Unofficial key: option (1). Genetic inheritance is the 'nature' factor; the others are environmental ('nurture').",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (1)। आनुवंशिक विरासत 'नैसर्गिकता' है; बाकी पर्यावरणीय ('पालन-पोषण') कारक हैं।"
+  },
+  {
+    "n": 14,
+    "sec": "CDP",
+    "q": "Twelve years old Zuha's attitude towards learning as well as her interests are greatly influenced by her peers. Which of the following is the correct explanation for Zuha's attitude?",
+    "opts": [
+      "Development of attitudes takes place in a systematic and orderly manner.",
+      "Development is a complex interplay of hereditary factors and environment.",
+      "Agents of secondary socialization are a powerful influence in adolescence.",
+      "Primary socialization exerts a powerful influence on children."
+    ],
+    "hq": "बारह साल की जुहा की अधिगम के प्रति अभिवृत्ति और साथ ही उसकी रुचियाँ उसके साथियों से बहुत प्रभावित हैं। निम्नलिखित में से कौन-सी जुहा की अभिवृत्ति की सही व्याख्या है?",
+    "hopts": [
+      "अभिवृत्तियों का विकास व्यवस्थित एवं क्रमिक ढंग से होता है।",
+      "विकास वंशानुगत कारकों और पर्यावरण की एक जटिल परस्पर-क्रिया है।",
+      "किशोरावस्था में माध्यमिक समाजीकरण की संस्थाएँ एक शक्तिशाली प्रभाव हैं।",
+      "प्राथमिक समाजीकरण बच्चों पर एक शक्तिशाली प्रभाव डालता है।"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "C",
+    "expl": "Unofficial key: option (3). In adolescence, peers — agents of secondary socialization — powerfully influence attitudes and interests.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। किशोरावस्था में साथी — माध्यमिक समाजीकरण की संस्थाएँ — अभिवृत्ति और रुचियों को शक्तिशाली रूप से प्रभावित करते हैं।"
+  },
+  {
+    "n": 15,
+    "sec": "CDP",
+    "q": "Match the Piagetian concepts given in Column-A with their illustrative explanations given in Column-B :\nColumn-A: a. Hypothetical-deductive reasoning, b. Semiotic function, c. Seriation, d. Schema\nColumn-B: (i) Basic unit of knowledge—mental blocks, (ii) Ability to work with symbols, (iii) Ability to develop, consider and test hypothesis, (iv) Process of making an orderly arrangement\nChoose the correct option.",
+    "opts": [
+      "a-iv; b-iii; c-ii; d-i",
+      "a-ii; b-iii; c-iv; d-i",
+      "a-iii; b-iv; c-ii; d-i",
+      "a-iii; b-ii; c-iv; d-i"
+    ],
+    "hq": "स्तंभ-A में दी गई पियाजे की अवधारणाओं को स्तंभ-B में दी गई उनके उदाहरणस्वरूप व्याख्या से सुमेलित करें:\nस्तंभ-A: a. प्राक्कल्पनात्मक-निगमनात्मक तर्क, b. लाक्षणिक कार्य, c. क्रमबद्धता, d. स्कीमा\nस्तंभ-B: (i) ज्ञान की आधारभूत इकाई—मानसिक संरचना, (ii) संकेतों से कार्य करने की योग्यता, (iii) प्राक्कल्पना तैयार करने, उस पर विचार करने और उसके परीक्षण की योग्यता, (iv) क्रमबद्ध व्यवस्था (विन्यास) निर्मित करने का प्रक्रम\nसही विकल्प चुनें।",
+    "hopts": [
+      "a-iv; b-iii; c-ii; d-i",
+      "a-ii; b-iii; c-iv; d-i",
+      "a-iii; b-iv; c-ii; d-i",
+      "a-iii; b-ii; c-iv; d-i"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "D",
+    "expl": "Unofficial key: option (4). Hypothetical-deductive reasoning tests hypotheses, semiotic function uses symbols, seriation orders, and schema is the basic unit of knowledge.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। प्राक्कल्पनात्मक-निगमनात्मक तर्क प्राक्कल्पना का परीक्षण है, लाक्षणिक कार्य संकेतों से कार्य है, क्रमबद्धता क्रम-विन्यास है और स्कीमा ज्ञान की आधारभूत इकाई है।"
+  },
+  {
+    "n": 16,
+    "sec": "CDP",
+    "q": "Lev Vygotsky suggested that",
+    "opts": [
+      "language development and cognitive development are independent of each other",
+      "cognitive development is a socially mediated process",
+      "cognitive development takes place in a discontinuous fashion",
+      "cultural values and beliefs hamper cognitive development of children"
+    ],
+    "hq": "लेव वायगॉत्स्की ने सुझाव दिया कि",
+    "hopts": [
+      "भाषा विकास और संज्ञानात्मक विकास एक-दूसरे से स्वतंत्र होते हैं",
+      "संज्ञानात्मक विकास सामाजिक रूप से एक मध्यस्थ प्रक्रिया है",
+      "संज्ञानात्मक विकास असतत ढंग से होता है",
+      "सांस्कृतिक मूल्य और अवधारणाएँ बच्चों के संज्ञानात्मक विकास में बाधा डालते हैं"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "B",
+    "expl": "Unofficial key: option (2). For Vygotsky, cognitive development is socially mediated through interaction and culture.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। वायगॉत्स्की के अनुसार संज्ञानात्मक विकास अंतःक्रिया और संस्कृति के माध्यम से सामाजिक रूप से मध्यस्थ प्रक्रिया है।"
+  },
+  {
+    "n": 17,
+    "sec": "CDP",
+    "q": "Which of the following statements about children are correct according to Lev Vygotsky?\n(i) Children are egocentric.\n(ii) Children are social beings.\n(iii) Children have a zone of proximal development.\n(iv) Children are born as a blank slate.\nChoose the correct option.",
+    "opts": [
+      "(i) and (iv)",
+      "(i) and (iii)",
+      "(ii) and (iii)",
+      "(i), (ii) and (iii)"
+    ],
+    "hq": "लेव वायगॉत्स्की के अनुसार, बच्चों के बारे में निम्नलिखित में से कौन-से कथन सही हैं?\n(i) बच्चे आत्मकेंद्रित होते हैं।\n(ii) बच्चे सामाजिक प्राणी होते हैं।\n(iii) बच्चों के समीपस्थ विकास का क्षेत्र होता है।\n(iv) बच्चे कोरी पट्टी के रूप में जन्म लेते हैं।\nसही विकल्प चुनें।",
+    "hopts": [
+      "(i) और (iv)",
+      "(i) और (iii)",
+      "(ii) और (iii)",
+      "(i), (ii) और (iii)"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "C",
+    "expl": "Unofficial key: option (3). Vygotsky saw children as social beings with a zone of proximal development.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। वायगॉत्स्की बच्चों को सामाजिक प्राणी मानते थे जिनका समीपस्थ विकास का क्षेत्र होता है।"
+  },
+  {
+    "n": 18,
+    "sec": "CDP",
+    "q": "A child reasons that “social system must be maintained”. According to Lawrence Kohlberg, which stage of moral development is the child in?",
+    "opts": [
+      "Individual reward orientation",
+      "Obedience orientation",
+      "Law and order orientation",
+      "Universal ethical principle"
+    ],
+    "hq": "एक बच्चा तर्क देता है कि “सामाजिक व्यवस्था को बनाए रखना चाहिए”। लॉरेन्स कोहलबर्ग के अनुसार, बच्चा नैतिक विकास के किस चरण में है?",
+    "hopts": [
+      "व्यक्तिगत लाभ उन्मुखता",
+      "आज्ञापालन उन्मुखता",
+      "कानून और व्यवस्था उन्मुखता",
+      "सार्वभौमिक नैतिकता का सिद्धांत"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "C",
+    "expl": "Unofficial key: option (3). Maintaining the social system is Kohlberg's law and order orientation (conventional level).",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। सामाजिक व्यवस्था बनाए रखना कोहलबर्ग की कानून और व्यवस्था उन्मुखता (पारंपरिक स्तर) है।"
+  },
+  {
+    "n": 19,
+    "sec": "CDP",
+    "q": "When Neetu reasons that some specific rules in the school should be changed because they are unjust and unfair as they do not value welfare of all children, which stage of reasoning is she demonstrating, according to Lawrence Kohlberg?",
+    "opts": [
+      "Postconventional morality",
+      "Autonomous morality",
+      "Heteronomous morality",
+      "Conventional morality"
+    ],
+    "hq": "जब नीतू तर्क देती है कि स्कूल में कुछ विशिष्ट नियम बदले जाने चाहिए, क्योंकि वे अन्यायपूर्ण व अनुचित होने के कारण सभी बच्चों के हित में नहीं हैं, नीतू लॉरेन्स कोहलबर्ग के अनुसार, तर्क के किस चरण को प्रदर्शित कर रही है?",
+    "hopts": [
+      "उत्तर-पारंपरिक नैतिकता",
+      "स्वायत्त नैतिकता",
+      "विषम नैतिकता",
+      "पारंपरिक नैतिकता"
+    ],
+    "ans": [
+      0
+    ],
+    "key": "A",
+    "expl": "Unofficial key: option (1). Questioning rules on grounds of justice and welfare is postconventional moral reasoning.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (1)। न्याय और कल्याण के आधार पर नियमों पर प्रश्न उठाना उत्तर-पारंपरिक नैतिक तर्क है।"
+  },
+  {
+    "n": 20,
+    "sec": "CDP",
+    "q": "Which among the following classroom pedagogy practices is most suitable in the context of progressive education?",
+    "opts": [
+      "Students collaboratively learn and construct knowledge.",
+      "Students memorize the concepts from a textbook by themselves.",
+      "Teacher delivers/reads a lesson and students take notes.",
+      "Prepare the students exclusively for vocational occupation."
+    ],
+    "hq": "निम्नलिखित में से कौन-सी कक्षाई शिक्षाशास्त्रीय प्रणाली प्रगतिशील शिक्षा के संदर्भ में सबसे उपयुक्त है?",
+    "hopts": [
+      "शिक्षार्थी सहयोगात्मक रूप से सीखते हैं एवं ज्ञान का सृजन करते हैं।",
+      "शिक्षार्थी पाठ्यपुस्तक से अवधारणाओं का स्वयं प्रत्यास्मरण करते हैं।",
+      "शिक्षिका पाठ का वाचन करती है और विद्यार्थी नोट करते हैं।",
+      "शिक्षार्थियों को केवल व्यावसायिक पेशे के लिए तैयार किया जाता है।"
+    ],
+    "ans": [
+      0
+    ],
+    "key": "A",
+    "expl": "Unofficial key: option (1). Progressive education centres on collaborative learning and knowledge construction.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (1)। प्रगतिशील शिक्षा सहयोगात्मक सीखने और ज्ञान-सृजन पर केंद्रित है।"
+  },
+  {
+    "n": 21,
+    "sec": "CDP",
+    "q": "Standardized intelligence tests are criticized for being",
+    "opts": [
+      "valid measures of academic ability",
+      "culturally biased and ignoring contextual factors",
+      "deliberating influence of environmental factors",
+      "reliable in measuring intelligence quotient"
+    ],
+    "hq": "मानकीकृत बुद्धि परीक्षणों की आलोचना इसलिए की जाती है, क्योंकि वे",
+    "hopts": [
+      "अकादमिक क्षमता के वैध मापदंड होते हैं",
+      "सांस्कृतिक रूप से पक्षपाती होते हैं और प्रासंगिक कारकों को अनदेखा करते हैं",
+      "वातावरणीय कारकों के सोद्देश्य प्रभुत्व होते हैं",
+      "बुद्धि-लब्धि को मापने के लिए विश्वसनीय होते हैं"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "B",
+    "expl": "Unofficial key: option (2). Standardized tests are criticized for cultural bias and for ignoring contextual factors.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। मानकीकृत परीक्षणों की आलोचना सांस्कृतिक पक्षपात और प्रासंगिक कारकों की अनदेखी के लिए होती है।"
+  },
+  {
+    "n": 22,
+    "sec": "CDP",
+    "q": "Who claimed that thought not only determines language but precedes it?",
+    "opts": [
+      "Ivan Pavlov",
+      "Jean-Jacques Rousseau",
+      "Lev Vygotsky",
+      "Jean Piaget"
+    ],
+    "hq": "किसने दावा किया था कि सोच केवल भाषा को संचालित ही नहीं करती अपितु भाषा से पहले आती है?",
+    "hopts": [
+      "इवान पैवलोव",
+      "जीन-जैक्स रूसो",
+      "लेव वायगोत्स्की",
+      "जीन पियाजे"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "D",
+    "expl": "Unofficial key: option (4). Piaget held that thought precedes and determines language.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। पियाजे के अनुसार सोच भाषा से पहले आती है और उसे संचालित करती है।"
+  },
+  {
+    "n": 23,
+    "sec": "CDP",
+    "q": "Assertion (A) : Children of different genders differ in size, growth rate as well as behavioural and emotional characteristics.\nReason (R) : Gender-based differences are a complex interplay of genetics and environment.\nChoose the correct option.",
+    "opts": [
+      "Both A and R are false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is true but R is false."
+    ],
+    "hq": "अभिकथन (A) : विभिन्न जेंडर के बच्चे आकार, विकास दर के साथ-साथ व्यावहारिक और भावनात्मक विशेषताओं में भिन्न होते हैं।\nकारण (R) : जेंडर-आधारित अंतर आनुवंशिकी और पर्यावरण की एक जटिल पारस्परिक-प्रक्रिया है।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A और R दोनों गलत हैं।",
+      "A और R दोनों सही हैं तथा A की R सही व्याख्या करता है।",
+      "A और R दोनों सही हैं लेकिन A की R सही व्याख्या नहीं करता है।",
+      "A सही है लेकिन R गलत है।"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "B",
+    "expl": "Unofficial key: option (2). Both are true and the genetics–environment interplay explains gender-based differences.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। दोनों सही हैं और आनुवंशिकी–पर्यावरण की पारस्परिक-प्रक्रिया जेंडर-आधारित अंतरों की व्याख्या करती है।"
+  },
+  {
+    "n": 24,
+    "sec": "CDP",
+    "q": "Assertion (A) : There exists considerable variation in academic achievement of students in a classroom.\nReason (R) : Individual differences are the obvious and inevitable result only of individual's genetic makeup.\nChoose the correct option.",
+    "opts": [
+      "Both A and R are false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is true but R is false."
+    ],
+    "hq": "अभिकथन (A) : एक कक्षा में विद्यार्थियों के बीच शैक्षणिक उपलब्धि में काफी भिन्नताएँ होती हैं।\nकारण (R) : वैयक्तिक भिन्नताएँ केवल व्यक्ति की आनुवंशिकता का स्पष्ट और निश्चित परिणाम हैं।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A और R दोनों गलत हैं।",
+      "A और R दोनों सही हैं तथा A की R सही व्याख्या करता है।",
+      "A और R दोनों सही हैं लेकिन A की R सही व्याख्या नहीं करता है।",
+      "A सही है लेकिन R गलत है।"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "D",
+    "expl": "Unofficial key: option (4). Achievement varies, but individual differences are not due to genetics alone, so R is false.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। उपलब्धि में भिन्नता होती है, लेकिन वैयक्तिक भिन्नताएँ केवल आनुवंशिकता से नहीं होतीं, इसलिए R गलत है।"
+  },
+  {
+    "n": 25,
+    "sec": "CDP",
+    "q": "There are three types of evaluation and their functions mentioned below. Match Column-A (Types of evaluation) with Column-B (Functions):\nColumn-A: a. Summative evaluation, b. Diagnostic evaluation, c. Formative evaluation\nColumn-B: (i) To certify a person, (ii) To know mastery in content, (iii) To solve learning difficulty\nChoose the correct option.",
+    "opts": [
+      "a-i; b-iii; c-ii",
+      "a-i; b-ii; c-iii",
+      "a-ii; b-iii; c-i",
+      "a-iii; b-i; c-ii"
+    ],
+    "hq": "नीचे तीन प्रकार के मूल्यांकन और उनके कार्य उल्लिखित हैं। स्तंभ-A (मूल्यांकन के प्रकार) को स्तंभ-B (कार्य) से सुमेलित करें:\nस्तंभ-A: a. समाकलनात्मक मूल्यांकन, b. नैदानिक मूल्यांकन, c. निर्माणात्मक मूल्यांकन\nस्तंभ-B: (i) किसी व्यक्ति को प्रमाणित करना, (ii) विषय-वस्तु में प्रवीणता प्राप्त करना, (iii) अधिगम कठिनाई का समाधान करना\nसही विकल्प चुनें।",
+    "hopts": [
+      "a-i; b-iii; c-ii",
+      "a-i; b-ii; c-iii",
+      "a-ii; b-iii; c-i",
+      "a-iii; b-i; c-ii"
+    ],
+    "ans": [
+      0
+    ],
+    "key": "A",
+    "expl": "Unofficial key: option (1). Summative certifies, diagnostic resolves learning difficulty, and formative checks mastery in content.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (1)। समाकलनात्मक प्रमाणित करता है, नैदानिक अधिगम कठिनाई का समाधान करता है और निर्माणात्मक विषय-वस्तु में प्रवीणता देखता है।"
+  },
+  {
+    "n": 26,
+    "sec": "CDP",
+    "q": "Assertion (A) : A teacher should use a variety of assessment methods to gather information about students' learning.\nReason (R) : Assessment for learning is an ongoing process that involves collecting information about students' learning to inform educational decisions.\nChoose the correct option.",
+    "opts": [
+      "Both A and R are false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is true but R is false."
+    ],
+    "hq": "अभिकथन (A) : एक शिक्षक को विद्यार्थियों के अधिगम के बारे में जानकारी इकट्ठी करने के लिए विभिन्न प्रकार के आकलन उपकरणों का प्रयोग करना चाहिए।\nकारण (R) : अधिगम के लिए आकलन एक निरंतर प्रक्रिया है, जिसमें शैक्षिक निर्णय लेने के लिए विद्यार्थियों के अधिगम के बारे में जानकारी इकट्ठी करना शामिल होता है।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A और R दोनों गलत हैं।",
+      "A और R दोनों सही हैं तथा A की R सही व्याख्या करता है।",
+      "A और R दोनों सही हैं लेकिन A की R सही व्याख्या नहीं करता है।",
+      "A सही है लेकिन R गलत है।"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "B",
+    "expl": "Unofficial key: option (2). Both are true and assessment for learning explains why varied tools are needed.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। दोनों सही हैं और अधिगम के लिए आकलन बताता है कि विभिन्न उपकरण क्यों आवश्यक हैं।"
+  },
+  {
+    "n": 27,
+    "sec": "CDP",
+    "q": "Assertion (A) : Genuine inclusion requires participation of all learners, developing a sense of belonging and providing appropriate support for diverse learners.\nReason (R) : Teaching students to think about their own thinking in diverse ways is an efficient way to promote learning.\nChoose the correct option.",
+    "opts": [
+      "Both A and R are false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is true but R is false."
+    ],
+    "hq": "अभिकथन (A) : वास्तविक (मौलिक) समावेशन में सभी अधिगमकर्ता (शिक्षार्थियों) की भागीदारी, अपनत्व की भावना विकसित करना और विविध शिक्षार्थियों के लिए समुपयुक्त सहयोग उपलब्ध कराना अपेक्षित है।\nकारण (R) : अधिगम के संवर्धन के लिए विद्यार्थियों को अपने स्वयं के चिंतन के बारे में अलग-अलग ढंग से विचार करने का शिक्षण एक कुशल तरीका है।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A और R दोनों गलत हैं।",
+      "A और R दोनों सही हैं तथा A की R सही व्याख्या करता है।",
+      "A और R दोनों सही हैं लेकिन A की R सही व्याख्या नहीं करता है।",
+      "A सही है लेकिन R गलत है।"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "C",
+    "expl": "Unofficial key: option (3). Both are true, but metacognitive teaching does not explain genuine inclusion.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। दोनों सही हैं, लेकिन अधिसंज्ञानात्मक शिक्षण वास्तविक समावेशन की व्याख्या नहीं करता।"
+  },
+  {
+    "n": 28,
+    "sec": "CDP",
+    "q": "For inclusion of students belonging to economically weaker section, it is important that",
+    "opts": [
+      "they are placed and taught in a separate section within school",
+      "culturally relevant curriculum and responsive pedagogy are implemented",
+      "teachers set and maintain minimal expectations from them",
+      "their socio-cultural background is disregarded and ignored"
+    ],
+    "hq": "आर्थिक रूप से कमजोर वर्ग के विद्यार्थियों को शामिल करने के लिए, यह महत्त्वपूर्ण है कि",
+    "hopts": [
+      "उनके लिए विद्यालय में एक अलग कक्षा निर्धारित करके उन्हें पढ़ाया जाए",
+      "सांस्कृतिक रूप से प्रासंगिक पाठ्यक्रम और उत्तरदायी शिक्षाशास्त्र लागू किए जाएँ",
+      "शिक्षक उनसे न्यूनतम अपेक्षाएँ निर्धारित करें और इन अपेक्षाओं को बनाए रखें",
+      "उनकी सामाजिक-सांस्कृतिक पृष्ठभूमि की अवहेलना और उपेक्षा की जाए"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "B",
+    "expl": "Unofficial key: option (2). Inclusion needs culturally relevant curriculum and responsive pedagogy, not segregation or low expectations.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। समावेशन के लिए सांस्कृतिक रूप से प्रासंगिक पाठ्यक्रम और उत्तरदायी शिक्षाशास्त्र चाहिए, अलगाव या न्यूनतम अपेक्षाएँ नहीं।"
+  },
+  {
+    "n": 29,
+    "sec": "CDP",
+    "q": "Which of the following actions by the teacher is likely to pose challenges for students with dyscalculia?",
+    "opts": [
+      "Using concrete materials such as coins and pebbles while teaching mathematical operations",
+      "Encouraging verbalization while solving the problems",
+      "Providing graph paper to help line up numbers and problems",
+      "Setting firm time limits for finishing the series of questions"
+    ],
+    "hq": "शिक्षक द्वारा निम्नलिखित में से कौन-सी क्रिया गुणज वैकल्य (डिस्कैल्कुलिया) वाले छात्रों के लिए चुनौतियाँ खड़ी कर सकती है?",
+    "hopts": [
+      "गणितीय संक्रियाओं को पढ़ाते समय ठोस सामग्री जैसे सिक्के और कंकड़ों का उपयोग करना",
+      "समस्याओं को हल करते समय मौखिकता को प्रोत्साहित करना",
+      "संख्याओं और समस्याओं को पंक्तिबद्ध करने में सहायता के लिए ग्राफ पेपर प्रदान करना",
+      "प्रश्नों की शृंखला को पूरा करने के लिए निश्चित समय-सीमा निर्धारित करना"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "D",
+    "expl": "Unofficial key: option (4). Firm time limits challenge students with dyscalculia; concrete materials, verbalization and graph paper support them.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। निश्चित समय-सीमा डिस्कैल्कुलिया वाले छात्रों के लिए चुनौती है; ठोस सामग्री, मौखिकता और ग्राफ पेपर सहायक हैं।"
+  },
+  {
+    "n": 30,
+    "sec": "CDP",
+    "q": "According to contemporary theories of giftedness, which among the following is a criterion that identifies gifted children?",
+    "opts": [
+      "Automaticity",
+      "Passion to master",
+      "Control over one's emotions and feelings",
+      "Divergent thinking"
+    ],
+    "hq": "प्रतिभाशाली विद्यार्थियों के समकालीन सिद्धांतों के अनुसार, निम्नलिखित में से कौन-सा आधार प्रतिभाशाली बच्चों को चिह्नित करता है?",
+    "hopts": [
+      "स्वतःचलन",
+      "महारत हासिल करने की इच्छा",
+      "अपने भावों व संवेगों को काबू करना",
+      "अपसारी सोच"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "B",
+    "expl": "Unofficial key: option (2). Disputed: RajasthanExam/Teaching Pariksha key gives 'passion to master', while BasicShikshaKhabar gives 'divergent thinking'. This file keeps the E7 key (B) — passion to master.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। विवादित: RajasthanExam/Teaching Pariksha कुंजी 'महारत हासिल करने की इच्छा' देती है, जबकि BasicShikshaKhabar 'अपसारी सोच' देता है। इस फ़ाइल में E7 कुंजी (B) — महारत हासिल करने की इच्छा — रखी गई है।"
+  }
+]

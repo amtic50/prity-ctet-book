@@ -1,0 +1,722 @@
+[
+  {
+    "n": 61,
+    "sec": "Social Science",
+    "q": "Which of the following statements about the stratosphere is correct?",
+    "opts": [
+      "It contains the largest amount of water vapour in the atmosphere.",
+      "All weather-related phenomena occur in the stratosphere.",
+      "It is the lowest layer of the atmosphere.",
+      "It is almost cloudless and contains a layer of ozone gas."
+    ],
+    "hq": "निम्नलिखित में से कौन-सा कथन समतापमंडल के बारे में सही है?",
+    "hopts": [
+      "इसमें वायुमंडल में जलवाष्प की सबसे अधिक मात्रा होती है।",
+      "सभी मौसम-संबंधी घटनाएँ समतापमंडल में होती हैं।",
+      "यह वायुमंडल की सबसे निचली परत है।",
+      "यह लगभग बादलरहित है और इसमें ओज़ोन गैस की एक परत होती है।"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "4",
+    "expl": "Unofficial key: option (4). The stratosphere lies above the troposphere, is almost cloudless, and contains the ozone layer; weather occurs mainly in the troposphere.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। समतापमंडल क्षोभमंडल के ऊपर होता है, लगभग बादलरहित होता है और इसमें ओज़ोन परत होती है; मौसम मुख्यतः क्षोभमंडल में होता है।"
+  },
+  {
+    "n": 62,
+    "sec": "Social Science",
+    "q": "Consider the following statements regarding different types of forests and vegetation:\nA. Tropical evergreen forests are found near the equator and close to the tropics in regions where there is heavy rainfall throughout the year.\nB. Tropical deciduous forests are also called monsoon forests because they are found in regions with seasonal change.\nC. Temperate evergreen forests are generally found on the western margins of continents.\nD. Temperate deciduous forests shed their leaves in the dry season and are found in regions such as north-eastern USA, China, New Zealand and Chile.\nWhich of the above statements are correct?",
+    "opts": [
+      "A, B, C and D",
+      "Only A, B and D",
+      "Only A, C and D",
+      "Only B and C"
+    ],
+    "hq": "विभिन्न प्रकार के वनों और वनस्पतियों के संबंध में निम्नलिखित कथनों पर विचार करें :\nA. उष्णकटिबंधीय सदाबहार वन भूमध्यरेखा के निकट तथा उष्णकटिबंधों के पास उन क्षेत्रों में पाए जाते हैं, जहाँ पूरे वर्ष भारी वर्षा होती है।\nB. उष्णकटिबंधीय पर्णपाती वनों को मानसूनी वन भी कहा जाता है, क्योंकि वे ऋतुगत परिवर्तन वाले क्षेत्रों में पाए जाते हैं।\nC. शीतोष्ण सदाबहार वन सामान्यतः महाद्वीपों के पश्चिमी किनारे पर पाए जाते हैं।\nD. शीतोष्ण पर्णपाती वन शुष्क ऋतु में अपनी पत्तियाँ गिरा देते हैं और उत्तर-पूर्वी संयुक्त राज्य अमेरिका, चीन, न्यूज़ीलैंड तथा चिली जैसे क्षेत्रों में पाए जाते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "hopts": [
+      "A, B, C और D",
+      "केवल A, B और D",
+      "केवल A, C और D",
+      "केवल B और C"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "2",
+    "expl": "Unofficial key: option (2). Statements A, B and D match the textbook description, while temperate evergreen forests are on the eastern, not western, margins of continents.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। कथन A, B और D पाठ्यपुस्तक के वर्णन से मेल खाते हैं, जबकि शीतोष्ण सदाबहार वन महाद्वीपों के पश्चिमी नहीं, पूर्वी किनारों पर पाए जाते हैं।"
+  },
+  {
+    "n": 63,
+    "sec": "Social Science",
+    "q": "Consider the following statements regarding Ladakh:\nA. Ladakh is a cold desert.\nB. It is located in the Great Himalayas.\nC. Being located in the Himalayas, this region receives very heavy rainfall.\nD. The Indus is an important river flowing through Ladakh.\nWhich of the above statements are correct?",
+    "opts": [
+      "Only A, C and D",
+      "Only A and B",
+      "Only A, B and D",
+      "Only B, C and D"
+    ],
+    "hq": "लद्दाख के संबंध में निम्नलिखित कथनों पर विचार करें :\nA. लद्दाख एक ठंडा मरुस्थल है।\nB. यह महान हिमालय में स्थित है।\nC. हिमालय में स्थित होने के कारण इस क्षेत्र में बहुत अधिक वर्षा होती है।\nD. सिंधु, लद्दाख से होकर बहने वाली एक महत्त्वपूर्ण नदी है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "hopts": [
+      "केवल A, C और D",
+      "केवल A और B",
+      "केवल A, B और D",
+      "केवल B, C और D"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "3",
+    "expl": "Unofficial key: option (3). Ladakh is a cold desert in the Great Himalayas through which the Indus flows, and it receives very little rainfall, so C is false.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। लद्दाख महान हिमालय में स्थित एक ठंडा मरुस्थल है जिससे सिंधु बहती है, और वहाँ वर्षा बहुत कम होती है, इसलिए C गलत है।"
+  },
+  {
+    "n": 64,
+    "sec": "Social Science",
+    "q": "Which of the following statements about the extraction of minerals is correct?",
+    "opts": [
+      "Quarrying is used only for extracting petroleum and natural gas.",
+      "Minerals found at greater depth are extracted by open-cast mining.",
+      "Petroleum and natural gas are generally extracted by drilling.",
+      "Minerals found near the surface are always extracted by shaft mining."
+    ],
+    "hq": "खनिजों के निष्कर्षण के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+    "hopts": [
+      "उत्खनन का उपयोग केवल पेट्रोलियम और प्राकृतिक गैस के निष्कर्षण के लिए किया जाता है।",
+      "अधिक गहराई पर पाए जाने वाले खनिजों का निष्कर्षण खुले (विवृत) खनन से किया जाता है।",
+      "पेट्रोलियम और प्राकृतिक गैस का सामान्यतः प्रवेधन द्वारा निष्कर्षण किया जाता है।",
+      "सतह के निकट पाए जाने वाले खनिजों का निष्कर्षण हमेशा शाफ्ट खनन द्वारा किया जाता है।"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "3",
+    "expl": "Unofficial key: option (3). Petroleum and natural gas occur deep underground and are brought out by drilling; open-cast mining is for minerals near the surface.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। पेट्रोलियम और प्राकृतिक गैस गहराई में पाए जाते हैं और प्रवेधन द्वारा निकाले जाते हैं; खुला खनन सतह के निकट के खनिजों के लिए होता है।"
+  },
+  {
+    "n": 65,
+    "sec": "Social Science",
+    "q": "Assertion (A): Agriculture is considered a primary activity.\nReason (R): Primary activities include agriculture, fishing and gathering.\nChoose the correct option.",
+    "opts": [
+      "A is false but R is true.",
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is true but R is false."
+    ],
+    "hq": "अभिकथन (A) : कृषि को प्राथमिक क्रियाकलाप माना जाता है।\nकारण (R) : प्राथमिक क्रियाकलापों में कृषि, मछली पकड़ना और संग्रहण शामिल हैं।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A गलत है लेकिन R सही है।",
+      "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+      "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "A सही है लेकिन R गलत है।"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "2",
+    "expl": "Unofficial key: option (2). Agriculture directly uses natural resources, like fishing and gathering, so it is a primary activity and R explains A.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। कृषि मछली पकड़ने और संग्रहण की तरह सीधे प्राकृतिक संसाधनों का उपयोग करती है, इसलिए यह प्राथमिक क्रियाकलाप है और R, A की व्याख्या करता है।"
+  },
+  {
+    "n": 66,
+    "sec": "Social Science",
+    "q": "Consider the following statements regarding the distribution and classification of major industries:\nA. Iron and steel and textile industries are old industries, while information technology is an emerging industry.\nB. Countries where the iron and steel industry is located include Maldives and Taiwan.\nC. The textile industry is concentrated in India, Hong Kong, South Korea, Japan and Taiwan.\nWhich of the above statements are correct?",
+    "opts": [
+      "A, B and C",
+      "Only A and B",
+      "Only A and C",
+      "Only B and C"
+    ],
+    "hq": "प्रमुख उद्योगों के वितरण और वर्गीकरण के संबंध में निम्नलिखित कथनों पर विचार करें :\nA. लोहा और इस्पात तथा वस्त्र उद्योग पुराने उद्योग हैं, जबकि सूचना प्रौद्योगिकी एक उभरता हुआ उद्योग है।\nB. जिन देशों में लोहा और इस्पात उद्योग स्थित है, उनमें मालदीव और ताइवान शामिल हैं।\nC. वस्त्र उद्योग भारत, हांगकांग, दक्षिण कोरिया, जापान और ताइवान में केंद्रित है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "hopts": [
+      "A, B और C",
+      "केवल A और B",
+      "केवल A और C",
+      "केवल B और C"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "3",
+    "expl": "Unofficial key: option (3). A and C are correct; Maldives is not listed among iron-and-steel producing countries, so B is false.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। A और C सही हैं; मालदीव लोहा-इस्पात उत्पादक देशों में शामिल नहीं है, इसलिए B गलत है।"
+  },
+  {
+    "n": 67,
+    "sec": "Social Science",
+    "q": "Match Column-I with Column-II regarding factors affecting soil formation and choose the correct code:\nColumn-I (Factor): (a) Parent rock, (b) Climate, (c) Relief, (d) Time\nColumn-II (Effect/Role): (i) Altitude and slope determine the accumulation of soil, (ii) Determines colour, texture, chemical properties, mineral content and permeability, (iii) Determines the thickness of the soil layer, (iv) Temperature and rainfall affect the rate of weathering and humus formation",
+    "opts": [
+      "(a)–(iii), (b)–(iv), (c)–(i), (d)–(ii)",
+      "(a)–(ii), (b)–(iv), (c)–(i), (d)–(iii)",
+      "(a)–(iv), (b)–(ii), (c)–(iii), (d)–(i)",
+      "(a)–(ii), (b)–(i), (c)–(iv), (d)–(iii)"
+    ],
+    "hq": "मृदा निर्माण को प्रभावित करने वाले कारकों के संबंध में स्तंभ-I का स्तंभ-II से मिलान करें और सही कूट चुनें :\nस्तंभ-I (कारक) : (a) जनक शैल, (b) जलवायु, (c) उच्चावच, (d) समय\nस्तंभ-II (प्रभाव/भूमिका) : (i) तुंगता और ढाल, मृदा के संचय को निर्धारित करते हैं, (ii) रंग, बनावट, रासायनिक गुण, खनिज पदार्थ और पारगम्यता को निर्धारित करता है, (iii) मिट्टी की परत की मोटाई तय करता है, (iv) तापमान और वर्षा, अपक्षय तथा ह्यूमस निर्माण की दर को प्रभावित करते हैं",
+    "hopts": [
+      "(a)–(iii), (b)–(iv), (c)–(i), (d)–(ii)",
+      "(a)–(ii), (b)–(iv), (c)–(i), (d)–(iii)",
+      "(a)–(iv), (b)–(ii), (c)–(iii), (d)–(i)",
+      "(a)–(ii), (b)–(i), (c)–(iv), (d)–(iii)"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "2",
+    "expl": "Unofficial key: option (2). Parent rock gives colour, texture and minerals; climate controls weathering and humus; relief controls accumulation; time determines thickness.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। जनक शैल रंग, बनावट और खनिज देती है; जलवायु अपक्षय और ह्यूमस को नियंत्रित करती है; उच्चावच संचय को और समय मोटाई को निर्धारित करता है।"
+  },
+  {
+    "n": 68,
+    "sec": "Social Science",
+    "q": "Consider the following statements:\nA. Prejudice means making negative judgements about other people or considering them inferior.\nB. Stereotyping involves fixing people into a particular image on the basis of notions formed about a group.\nC. Stereotypes always help us understand each person as a distinct individual.\nWhich of the above statements are correct?",
+    "opts": [
+      "A, B and C",
+      "Only A and B",
+      "Only B and C",
+      "Only A and C"
+    ],
+    "hq": "निम्नलिखित कथनों पर विचार करें :\nA. पूर्वाग्रह का अर्थ है दूसरे लोगों के बारे में नकारात्मक निर्णय करना या उन्हें हीन समझना।\nB. रूढ़िवादिता में किसी समूह के बारे में बनी धारणाओं के आधार पर लोगों को एक विशेष छवि में बाँध देना शामिल है।\nC. रूढ़िवादिताएँ हमेशा हमें प्रत्येक व्यक्ति को एक विशिष्ट व्यक्ति के रूप में समझने में सहायता करती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "hopts": [
+      "A, B और C",
+      "केवल A और B",
+      "केवल B और C",
+      "केवल A और C"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "2",
+    "expl": "Unofficial key: option (2). A and B correctly define prejudice and stereotyping; stereotypes prevent seeing a person as a distinct individual, so C is false.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। A और B पूर्वाग्रह और रूढ़िवादिता की सही परिभाषा देते हैं; रूढ़िवादिताएँ व्यक्ति को विशिष्ट रूप में देखने से रोकती हैं, इसलिए C गलत है।"
+  },
+  {
+    "n": 69,
+    "sec": "Social Science",
+    "q": "Consider the following pairs: Officer/Institution — Work\n(a) Patwari — (i) Measuring land and keeping records\n(b) Tehsildar — (ii) Supervises patwaris and hears land-related disputes\n(c) Police station — (iii) Inquires into cases in its area and takes action\n(d) Gram Sabha — (iv) Maintains the land records of the village\nWhich pairs are correctly matched?",
+    "opts": [
+      "Only (a)-(i), (b)-(iii) and (c)-(iv)",
+      "Only (a)-(i), (b)-(ii) and (c)-(iii)",
+      "Only (a)-(ii), (b)-(i) and (c)-(iv)",
+      "Only (a)-(iii), (b)-(ii) and (c)-(i)"
+    ],
+    "hq": "निम्नलिखित युग्मों पर विचार करें : अधिकारी/संस्था — कार्य\n(a) पटवारी — (i) भूमि का मापन और रिकॉर्ड रखना\n(b) तहसीलदार — (ii) पटवारियों का निरीक्षण करता है और भूमि-संबंधी विवादों की सुनवाई करता है\n(c) पुलिस थाना — (iii) अपने क्षेत्र के मामलों की जाँच करता है और कार्रवाई करता है\n(d) ग्राम सभा — (iv) गाँव के भूमि-अभिलेखों को बनाए रखती है\nकौन-से युग्म सही सुमेलित हैं?",
+    "hopts": [
+      "केवल (a)-(i), (b)-(iii) और (c)-(iv)",
+      "केवल (a)-(i), (b)-(ii) और (c)-(iii)",
+      "केवल (a)-(ii), (b)-(i) और (c)-(iv)",
+      "केवल (a)-(iii), (b)-(ii) और (c)-(i)"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "2",
+    "expl": "Unofficial key: option (2). The patwari, tehsildar and police station pairs are correct; land records are kept by the patwari, not the Gram Sabha.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। पटवारी, तहसीलदार और पुलिस थाने के युग्म सही हैं; भूमि-अभिलेख पटवारी रखता है, ग्राम सभा नहीं।"
+  },
+  {
+    "n": 70,
+    "sec": "Social Science",
+    "q": "Consider the following statements:\nStatement I: The Municipal Corporation is responsible for many civic services such as street lighting, garbage collection and water supply.\nStatement II: Councillors in the Municipal Corporation are appointed by the Commissioner.\nChoose the correct option.",
+    "opts": [
+      "Statement I is false but Statement II is true.",
+      "Both Statement I and Statement II are true.",
+      "Both Statement I and Statement II are false.",
+      "Statement I is true but Statement II is false."
+    ],
+    "hq": "निम्नलिखित कथनों पर विचार करें :\nकथन I : नगर निगम कई नागरिक सेवाओं जैसे सड़कों पर रोशनी, कूड़ा एकत्र करना और जलापूर्ति के लिए उत्तरदायी है।\nकथन II : नगर निगम में पार्षदों की नियुक्ति आयुक्त द्वारा की जाती है।\nसही विकल्प चुनें।",
+    "hopts": [
+      "कथन I गलत है लेकिन कथन II सही है।",
+      "कथन I और कथन II दोनों सही हैं।",
+      "कथन I और कथन II दोनों गलत हैं।",
+      "कथन I सही है लेकिन कथन II गलत है।"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "4",
+    "expl": "Unofficial key: option (4). The corporation provides civic services, but councillors are elected by the people, not appointed by the Commissioner.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। निगम नागरिक सेवाएँ देता है, लेकिन पार्षद जनता द्वारा चुने जाते हैं, आयुक्त द्वारा नियुक्त नहीं होते।"
+  },
+  {
+    "n": 71,
+    "sec": "Social Science",
+    "q": "Consider the following statements:\nA. Agricultural labourers depend for their livelihood on work done in other people's fields.\nB. Small farmers may own land but their land may be barely sufficient to meet their needs.\nC. All rural families depend completely on agriculture.\nD. Rural people can also earn their livelihood through fishing, animal husbandry, dairy production and forest gathering.\nWhich of the above statements are correct?",
+    "opts": [
+      "A, B, C and D",
+      "Only B and C",
+      "Only A, B and D",
+      "Only A and C"
+    ],
+    "hq": "निम्नलिखित कथनों पर विचार करें :\nA. कृषि मजदूर अपनी आजीविका के लिए दूसरे लोगों के खेतों में किए जाने वाले काम पर निर्भर रहते हैं।\nB. छोटे किसान भूमि के मालिक हो सकते हैं लेकिन उनकी भूमि उनकी आवश्यकताओं को पूरा करने के लिए मुश्किल से पर्याप्त हो सकती है।\nC. सभी ग्रामीण परिवार पूरी तरह कृषि पर निर्भर रहते हैं।\nD. ग्रामीण लोग मछली पकड़ने, पशुपालन, दुग्ध उत्पादन और वन-संग्रह के माध्यम से भी अपनी आजीविका कमा सकते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "hopts": [
+      "A, B, C और D",
+      "केवल B और C",
+      "केवल A, B और D",
+      "केवल A और C"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "3",
+    "expl": "Unofficial key: option (3). A, B and D are correct; rural livelihoods are diverse, so the claim that all rural families depend completely on agriculture is false.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। A, B और D सही हैं; ग्रामीण आजीविकाएँ विविध होती हैं, इसलिए सभी परिवारों का पूरी तरह कृषि पर निर्भर होना गलत है।"
+  },
+  {
+    "n": 72,
+    "sec": "Social Science",
+    "q": "Assertion (A): Casual workers in urban areas generally get less job security than permanent workers.\nReason (R): Casual workers are hired when the employer needs them, often during large orders or a particular season, and their jobs are not permanent.\nChoose the correct option.",
+    "opts": [
+      "A is false but R is true.",
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is true but R is false."
+    ],
+    "hq": "अभिकथन (A) : शहरी क्षेत्रों में आकस्मिक श्रमिकों को सामान्यतः स्थायी श्रमिकों की तुलना में कम रोज़गार सुरक्षा प्राप्त होती है।\nकारण (R) : आकस्मिक श्रमिकों को नियोक्ता की आवश्यकता होने पर काम पर रखा जाता है, अक्सर बड़े ऑर्डर या विशेष मौसम के दौरान, और उनकी नौकरियाँ स्थायी नहीं होतीं।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A गलत है लेकिन R सही है।",
+      "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+      "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "A सही है लेकिन R गलत है।"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "2",
+    "expl": "Unofficial key: option (2). Casual workers are hired only as needed and their jobs are not permanent, which is exactly why they have less job security.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। आकस्मिक श्रमिक केवल आवश्यकता पर रखे जाते हैं और उनकी नौकरी स्थायी नहीं होती, यही कारण है कि उन्हें रोज़गार सुरक्षा कम मिलती है।"
+  },
+  {
+    "n": 73,
+    "sec": "Social Science",
+    "q": "Consider the following statements regarding universal adult franchise and equality:\nA. Universal adult franchise is an essential aspect of all democracies.\nB. The idea of universal adult franchise is based on the idea of equality, because every adult, regardless of his wealth and the community he belongs to, gets one vote.\nC. Universal adult franchise ensures equality in all aspects of social life.\nD. Equal voting rights depend on differences in people's social and economic status.\nWhich of the above statements are correct?",
+    "opts": [
+      "Only A, C and D",
+      "Only A and B",
+      "Only B and C",
+      "Only A, B and D"
+    ],
+    "hq": "सार्वभौमिक वयस्क मताधिकार और समानता के संबंध में निम्नलिखित कथनों पर विचार करें :\nA. सार्वभौमिक वयस्क मताधिकार सभी लोकतंत्रों का एक आवश्यक पहलू है।\nB. सार्वभौमिक वयस्क मताधिकार का विचार समानता के विचार पर आधारित है, क्योंकि प्रत्येक वयस्क को, उसकी संपत्ति और वह जिस समुदाय से संबंधित है, उसकी परवाह किए बिना, एक मत प्राप्त होता है।\nC. सार्वभौमिक वयस्क मताधिकार सामाजिक जीवन के सभी पहलुओं में समानता सुनिश्चित करता है।\nD. समान मतदान अधिकार लोगों की सामाजिक और आर्थिक स्थिति में अंतर पर निर्भर करते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "hopts": [
+      "केवल A, C और D",
+      "केवल A और B",
+      "केवल B और C",
+      "केवल A, B और D"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "2",
+    "expl": "Unofficial key: option (2). Universal adult franchise is essential to democracy and rests on one person-one vote; it does not by itself ensure equality in all social life.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। सार्वभौमिक वयस्क मताधिकार लोकतंत्र के लिए आवश्यक है और एक व्यक्ति-एक मत पर आधारित है; यह अकेले सामाजिक जीवन के सभी पहलुओं में समानता सुनिश्चित नहीं करता।"
+  },
+  {
+    "n": 74,
+    "sec": "Social Science",
+    "q": "Which of the following statements correctly describes the ruling party in a state?",
+    "opts": [
+      "The political party which has the largest numerical strength in the Legislative Assembly, whether or not it has got a majority.",
+      "The political party which has the support of more than one-third of the elected MLAs, whether or not all these MLAs belong to the same party.",
+      "The political party whose members are nominated by the President to the Legislative Assembly to represent the state.",
+      "The political party whose candidates have won in more than half the constituencies of the state Legislative Assembly."
+    ],
+    "hq": "निम्नलिखित में से कौन-सा कथन किसी राज्य में सत्ताधारी दल का सही वर्णन करता है?",
+    "hopts": [
+      "वह राजनीतिक दल, जिसके पास विधान-सभा में सबसे बड़ी संख्यात्मक शक्ति हो, चाहे उसे बहुमत प्राप्त हुआ हो या नहीं।",
+      "वह राजनीतिक दल, जिसे निर्वाचित विधायकों के एक-तिहाई से अधिक का समर्थन प्राप्त हो, चाहे ये सभी विधायक एक ही दल से संबंधित हों या नहीं।",
+      "वह राजनीतिक दल, जिसके सदस्यों को राज्य का प्रतिनिधित्व करने के लिए राष्ट्रपति द्वारा विधान-सभा में नामित किया जाता है।",
+      "वह राजनीतिक दल, जिसके उम्मीदवार राज्य विधान-सभा के आधे से अधिक निर्वाचन-क्षेत्रों में विजयी हुए हों।"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "4",
+    "expl": "Unofficial key: option (4). The ruling party is the one whose candidates win more than half the seats in the state Legislative Assembly.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। सत्ताधारी दल वही होता है जिसके उम्मीदवार राज्य विधान-सभा की आधी से अधिक सीटों पर विजयी होते हैं।"
+  },
+  {
+    "n": 75,
+    "sec": "Social Science",
+    "q": "Assertion (A): Household work is often recognised in society as economically productive work.\nReason (R): In many societies household work and care work are mainly associated with women and it is assumed that women do it naturally.\nChoose the correct option.",
+    "opts": [
+      "A is true but R is false.",
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is false but R is true."
+    ],
+    "hq": "अभिकथन (A) : घरेलू कार्य को प्रायः समाज में आर्थिक रूप से उत्पादक कार्य के रूप में मान्यता दी जाती है।\nकारण (R) : अनेक समाजों में घरेलू कार्य और देखभाल का कार्य मुख्यतः महिलाओं से जुड़ा हुआ है और यह मान लिया जाता है कि महिलाएँ इसे स्वाभाविक रूप से करती हैं।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A सही है लेकिन R गलत है।",
+      "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+      "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "A गलत है लेकिन R सही है।"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "4",
+    "expl": "Unofficial key: option (4). Household and care work, assumed to be women's natural work, is generally not recognised as economically productive, so A is false and R is true.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। महिलाओं का स्वाभाविक कार्य माना जाने वाला घरेलू और देखभाल कार्य सामान्यतः आर्थिक रूप से उत्पादक नहीं माना जाता, इसलिए A गलत और R सही है।"
+  },
+  {
+    "n": 76,
+    "sec": "Social Science",
+    "q": "Which of the following best explains how the 'putting-out system' can put weavers in a position of dependence?",
+    "opts": [
+      "Weavers control the selling price of finished clothes in foreign markets.",
+      "Weavers independently decide what to make and sell it directly to consumers.",
+      "Weavers receive raw material from the merchant and also depend on the merchant to sell the finished cloth.",
+      "Weavers own the garment factories where shirts are finally made."
+    ],
+    "hq": "निम्नलिखित में से कौन-सा सबसे अच्छी तरह समझाता है कि 'बाहर देकर काम करवाने की व्यवस्था' (पुटिंग-आउट सिस्टम) बुनकरों को निर्भरता की स्थिति में कैसे डाल सकती है?",
+    "hopts": [
+      "बुनकर विदेशी बाज़ारों में तैयार वस्त्रों के विक्रय मूल्य को नियंत्रित करते हैं।",
+      "बुनकर स्वतंत्र रूप से तय करते हैं कि क्या बनाना है और उसे सीधे उपभोक्ताओं को बेचते हैं।",
+      "बुनकर व्यापारी से कच्चा माल प्राप्त करते हैं और तैयार कपड़े को बेचने के लिए भी व्यापारी पर निर्भर रहते हैं।",
+      "बुनकर उन वस्त्र कारखानों के मालिक होते हैं, जहाँ अंतिम रूप से कमीज़ें तैयार की जाती हैं।"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "3",
+    "expl": "Unofficial key: option (3). In the putting-out system the merchant supplies the raw material and controls sale of the finished cloth, making weavers dependent on him.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। पुटिंग-आउट व्यवस्था में व्यापारी कच्चा माल देता है और तैयार कपड़े की बिक्री नियंत्रित करता है, जिससे बुनकर उस पर निर्भर हो जाते हैं।"
+  },
+  {
+    "n": 77,
+    "sec": "Social Science",
+    "q": "Which of the following features of the Indian Constitution is mainly meant to protect citizens from the arbitrary and absolute exercise of power by the state?",
+    "opts": [
+      "Fundamental Rights",
+      "Federalism",
+      "Sovereignty",
+      "Separation of powers"
+    ],
+    "hq": "भारतीय संविधान की निम्नलिखित में से कौन-सी विशेषता मुख्य रूप से नागरिकों को राज्य की मनमानी और निरंकुश शक्ति के प्रयोग से सुरक्षा प्रदान करने के लिए है?",
+    "hopts": [
+      "मौलिक अधिकार",
+      "संघवाद",
+      "संप्रभुता",
+      "शक्तियों का पृथक्करण"
+    ],
+    "ans": [
+      0
+    ],
+    "key": "1",
+    "expl": "Unofficial key: option (1). Fundamental Rights protect citizens against arbitrary state action and can be enforced through the courts.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (1)। मौलिक अधिकार नागरिकों को राज्य की मनमानी कार्रवाई से बचाते हैं और न्यायालयों के माध्यम से लागू किए जा सकते हैं।"
+  },
+  {
+    "n": 78,
+    "sec": "Social Science",
+    "q": "Assertion (A): Question Hour is the important means by which Parliament keeps control over the executive.\nReason (R): During Question Hour, MPs mainly seek clarification from the government on matters of public importance when such matters have been formally debated in the House and accepted for discussion.\nChoose the correct option.",
+    "opts": [
+      "A is false but R is true.",
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is true but R is false."
+    ],
+    "hq": "अभिकथन (A) : प्रश्नकाल वह महत्त्वपूर्ण माध्यम है, जिसके द्वारा संसद कार्यपालिका पर नियंत्रण रखती है।\nकारण (R) : प्रश्नकाल के दौरान सांसद मुख्यतः सार्वजनिक महत्त्व के उन मामलों पर सरकार से स्पष्टीकरण माँगते हैं, जब ऐसे मामलों पर सदन में औपचारिक रूप से बहस हो चुकी हो और उन्हें चर्चा के लिए स्वीकृत किया जा चुका हो।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A गलत है लेकिन R सही है।",
+      "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+      "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "A सही है लेकिन R गलत है।"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "4",
+    "expl": "Unofficial key: option (4). Question Hour is a key way Parliament controls the executive, but questions are not limited to matters already formally debated and accepted for discussion.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। प्रश्नकाल संसद द्वारा कार्यपालिका पर नियंत्रण का प्रमुख माध्यम है, लेकिन प्रश्न केवल पहले से बहस हो चुके और चर्चा हेतु स्वीकृत मामलों तक सीमित नहीं होते।"
+  },
+  {
+    "n": 79,
+    "sec": "Social Science",
+    "q": "A powerful leader tries to influence a judge hearing a case connected with his family. However, there are safeguards by which the judge can decide the case without interference from the executive or the legislature. Which feature of the judiciary does this situation most directly show?",
+    "opts": [
+      "Parliamentary sovereignty",
+      "Judicial activism",
+      "Independence of the judiciary",
+      "Universal adult franchise"
+    ],
+    "hq": "एक शक्तिशाली नेता अपने परिवार से जुड़े एक मामले की सुनवाई कर रहे न्यायाधीश को प्रभावित करने का प्रयास करता है। हालाँकि, ऐसे सुरक्षा उपाय हैं जिनसे न्यायाधीश कार्यपालिका या विधायिका के हस्तक्षेप के बिना मामले का निर्णय कर सकता है। यह स्थिति न्यायपालिका की किस विशेषता को सबसे सीधे दर्शाती है?",
+    "hopts": [
+      "संसदीय संप्रभुता",
+      "न्यायिक सक्रियता",
+      "न्यायपालिका की स्वतंत्रता",
+      "सार्वभौमिक वयस्क मताधिकार"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "3",
+    "expl": "Unofficial key: option (3). Safeguards that let a judge decide without executive or legislative interference are the independence of the judiciary.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। कार्यपालिका या विधायिका के हस्तक्षेप के बिना निर्णय करने के सुरक्षा उपाय न्यायपालिका की स्वतंत्रता हैं।"
+  },
+  {
+    "n": 80,
+    "sec": "Social Science",
+    "q": "Consider the following statements regarding a fair trial:\nA. The accused should be given an opportunity to defend himself through a lawyer.\nB. It is the responsibility of the prosecution to prove the accused guilty beyond reasonable doubt.\nC. The judge should decide the case before examining the evidence presented in court.\nD. A trial can be considered fair even when the accused is not present and has not been given an opportunity to defend himself.\nChoose the correct option.",
+    "opts": [
+      "C and D are correct; A and B are false.",
+      "A and B are correct; C and D are false.",
+      "A and C are correct; B and D are false.",
+      "B and D are correct; A and C are false."
+    ],
+    "hq": "निष्पक्ष सुनवाई के संबंध में निम्नलिखित कथनों पर विचार करें :\nA. अभियुक्त को वकील द्वारा अपना बचाव करने का अवसर दिया जाना चाहिए।\nB. अभियोजन पक्ष की जिम्मेदारी है कि वह अभियुक्त को उचित संदेह से परे दोषी सिद्ध करे।\nC. न्यायाधीश को न्यायालय में प्रस्तुत साक्ष्यों की जाँच करने से पहले ही मामले का निर्णय कर लेना चाहिए।\nD. जब अभियुक्त उपस्थित न हो और उसे अपना बचाव करने का अवसर न दिया गया हो, तब भी सुनवाई को निष्पक्ष माना जा सकता है।\nसही विकल्प चुनें।",
+    "hopts": [
+      "C और D सही हैं; A और B गलत हैं।",
+      "A और B सही हैं; C और D गलत हैं।",
+      "A और C सही हैं; B और D गलत हैं।",
+      "B और D सही हैं; A और C गलत हैं।"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "2",
+    "expl": "Unofficial key: option (2). A fair trial requires a chance to defend through a lawyer and proof beyond reasonable doubt by the prosecution; C and D violate fairness.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। निष्पक्ष सुनवाई में वकील द्वारा बचाव का अवसर और अभियोजन द्वारा उचित संदेह से परे प्रमाण आवश्यक है; C और D निष्पक्षता के विरुद्ध हैं।"
+  },
+  {
+    "n": 81,
+    "sec": "Social Science",
+    "q": "Consider the following statements:\nA. Social sciences, like natural and physical sciences, are amenable to scientific inquiry (research), and at the same time they also show how the methods used by social sciences differ.\nB. Since social sciences are related to human society, they should mainly provide established information, not encourage asking questions.\nC. Teaching of social science should adopt methods that promote creativity, aesthetic sense and a critical perspective.\nD. The distinct methods of history, geography, political science and economics mean that an interdisciplinary approach should be avoided.\nWhich of the above statements are correct?",
+    "opts": [
+      "Only C and D",
+      "Only A and C",
+      "Only A and B",
+      "Only B and D"
+    ],
+    "hq": "निम्नलिखित कथनों पर विचार करें :\nA. सामाजिक विज्ञान भी प्राकृतिक और भौतिक विज्ञानों की तरह ही वैज्ञानिक जाँच (अनुसंधान) के अनुकूल हैं, और इसके साथ ही वे यह भी दर्शाते हैं कि सामाजिक विज्ञानों द्वारा उपयोग की जाने वाली पद्धतियाँ किस प्रकार भिन्न हैं।\nB. चूँकि सामाजिक विज्ञान मानव समाज से संबंधित हैं, इसलिए उन्हें मुख्यतः स्थापित जानकारी प्रदान करनी चाहिए, न कि प्रश्न पूछने को प्रोत्साहित करना चाहिए।\nC. सामाजिक विज्ञान के शिक्षण को ऐसे तरीके अपनाने चाहिए, जो रचनात्मकता, सौंदर्यबोध और आलोचनात्मक दृष्टिकोण को बढ़ावा दें।\nD. इतिहास, भूगोल, राजनीति विज्ञान और अर्थशास्त्र की विशिष्ट पद्धतियों का अर्थ है कि अंतर्विषयक दृष्टिकोण से बचना चाहिए।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "hopts": [
+      "केवल C और D",
+      "केवल A और C",
+      "केवल A और B",
+      "केवल B और D"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "2",
+    "expl": "Unofficial key: option (2). Social science allows scientific inquiry with its own methods and should foster creativity and critical thinking, so A and C are correct.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। सामाजिक विज्ञान अपनी पद्धतियों से वैज्ञानिक जाँच की अनुमति देता है और रचनात्मकता व आलोचनात्मक चिंतन को बढ़ावा देना चाहिए, इसलिए A और C सही हैं।"
+  },
+  {
+    "n": 82,
+    "sec": "Social Science",
+    "q": "Which of the following classroom practices is most consistent with the conception of a social science classroom?",
+    "opts": [
+      "Students are encouraged to express their opinions freely, without expecting them to give evidence in support of their ideas.",
+      "The teacher presents the accepted interpretation of a historical event so that students do not develop misconceptions.",
+      "Students are encouraged to discuss different interpretations, examine evidence and clearly express their arguments, while the teacher avoids imposing his personal beliefs on them.",
+      "Students memorise many interpretations of an event and reproduce them in examinations."
+    ],
+    "hq": "निम्नलिखित में से कौन-सी कक्षा-प्रथा सामाजिक विज्ञान की कक्षा की संकल्पना के सर्वाधिक अनुरूप है?",
+    "hopts": [
+      "विद्यार्थियों को, यह अपेक्षा किए बिना कि वे अपने विचारों के समर्थन में साक्ष्य दें, स्वतंत्र रूप से अपनी राय व्यक्त करने के लिए प्रोत्साहित किया जाता है।",
+      "शिक्षक किसी ऐतिहासिक घटना की स्वीकृत व्याख्या प्रस्तुत करता है ताकि विद्यार्थी भ्रांत धारणाएँ विकसित न करें।",
+      "विद्यार्थियों को विभिन्न व्याख्याओं पर चर्चा करने, साक्ष्यों की जाँच करने और अपने तर्क को स्पष्ट रूप से व्यक्त करने के लिए प्रोत्साहित किया जाता है, जबकि शिक्षक अपनी व्यक्तिगत मान्यताओं को उन पर थोपने से बचता है।",
+      "विद्यार्थी किसी घटना की अनेक व्याख्याओं को याद करते हैं और परीक्षाओं में उन्हें पुनः प्रस्तुत करते हैं।"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "3",
+    "expl": "Unofficial key: option (3). A social science classroom values discussion of interpretations based on evidence, without the teacher imposing personal beliefs.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। सामाजिक विज्ञान की कक्षा में साक्ष्यों पर आधारित व्याख्याओं पर चर्चा महत्त्वपूर्ण है, बिना शिक्षक द्वारा व्यक्तिगत मान्यताएँ थोपे।"
+  },
+  {
+    "n": 83,
+    "sec": "Social Science",
+    "q": "Consider the following statements regarding pedagogical practices in social science:\nA. The teaching-learning process in the classroom should help learners understand how knowledge is constructed in social science.\nB. Debate should be avoided in the social science classroom because different interpretations can confuse learners.\nC. Multidisciplinary thinking can help students develop a holistic understanding of social phenomena.\nD. Authentic tasks such as projects can provide opportunities for survey, data analysis, problem-solving and cooperation.\nChoose the correct option.",
+    "opts": [
+      "A and D are correct, while B and C are false.",
+      "A and B are correct, while C and D are false.",
+      "A, C and D are correct, while B is false.",
+      "B and C are correct, while A and D are false."
+    ],
+    "hq": "सामाजिक विज्ञान में शिक्षणशास्त्रीय प्रथाओं के संबंध में निम्नलिखित कथनों पर विचार करें :\nA. कक्षा में होने वाली शिक्षण-अधिगम प्रक्रिया से शिक्षार्थियों को यह समझने में सहायता मिलनी चाहिए कि सामाजिक विज्ञान में ज्ञान का निर्माण कैसे होता है।\nB. सामाजिक विज्ञान की कक्षा में वाद-विवाद से बचना चाहिए, क्योंकि अलग-अलग व्याख्याएँ शिक्षार्थियों को भ्रमित कर सकती हैं।\nC. बहुविषयक चिंतन विद्यार्थियों को सामाजिक घटनाओं की समग्र समझ विकसित करने में सहायता कर सकता है।\nD. परियोजनाओं जैसे प्रामाणिक कार्य सर्वेक्षण, आँकड़ा विश्लेषण, समस्या-समाधान और सहयोग के अवसर प्रदान कर सकते हैं।\nसही विकल्प चुनें।",
+    "hopts": [
+      "A और D सही हैं, जबकि B और C गलत हैं।",
+      "A और B सही हैं, जबकि C और D गलत हैं।",
+      "A, C और D सही हैं, जबकि B गलत है।",
+      "B और C सही हैं, जबकि A और D गलत हैं।"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "3",
+    "expl": "Unofficial key: option (3). Knowledge construction, multidisciplinary thinking and authentic project work are valued; debate should not be avoided, so B alone is false.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। ज्ञान-निर्माण, बहुविषयक चिंतन और प्रामाणिक परियोजना कार्य महत्त्वपूर्ण हैं; वाद-विवाद से बचना नहीं चाहिए, इसलिए केवल B गलत है।"
+  },
+  {
+    "n": 84,
+    "sec": "Social Science",
+    "q": "Which of the following statements most accurately shows the problems of teaching social science?",
+    "opts": [
+      "The main solution is to increase the amount of content so that students can gain broad factual knowledge.",
+      "The main problem is that students are exposed to too many interdisciplinary approaches.",
+      "The major difficulty arises because textbooks do not have enough factual content of social science.",
+      "Teaching of social science can be affected by rote learning, rigid subject divisions, weak links with students' lives and inadequately verified or biased content."
+    ],
+    "hq": "निम्नलिखित में से कौन-सा कथन सामाजिक विज्ञान के शिक्षण की समस्याओं को सबसे सटीक रूप से दर्शाता है?",
+    "hopts": [
+      "मुख्य समाधान सामग्री की मात्रा बढ़ाना है ताकि विद्यार्थी व्यापक तथ्यात्मक ज्ञान प्राप्त कर सकें।",
+      "मुख्य समस्या यह है कि विद्यार्थी बहुत अधिक अंतर्विषयक दृष्टिकोणों के संपर्क में आते हैं।",
+      "प्रमुख कठिनाई इसलिए उत्पन्न होती है, क्योंकि पाठ्यपुस्तकों में सामाजिक विज्ञान की तथ्यात्मक सामग्री पर्याप्त नहीं है।",
+      "सामाजिक विज्ञान का शिक्षण रटने, कठोर विषयगत विभाजनों, विद्यार्थियों के जीवन से कमजोर संबंधों तथा अपर्याप्त रूप से सत्यापित या पक्षपातपूर्ण सामग्री से प्रभावित हो सकता है।"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "4",
+    "expl": "Unofficial key: option (4). The recognised problems are rote learning, rigid subject boundaries, weak connection to learners' lives and unverified or biased content.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। मान्यता प्राप्त समस्याएँ रटना, कठोर विषयगत विभाजन, विद्यार्थियों के जीवन से कमजोर संबंध और असत्यापित या पक्षपातपूर्ण सामग्री हैं।"
+  },
+  {
+    "n": 85,
+    "sec": "Social Science",
+    "q": "At the upper primary level, from which of the following subjects will social studies draw its content?",
+    "opts": [
+      "History, Geography, Science and Political Science",
+      "History, Geography, Political Science and Economics",
+      "History, Environmental Science, Sociology and Economics",
+      "Geography, Political Science, Sociology and Psychology"
+    ],
+    "hq": "उच्च प्राथमिक स्तर पर सामाजिक अध्ययन अपनी विषय-वस्तु निम्नलिखित में से किन विषयों से ग्रहण करेगा?",
+    "hopts": [
+      "इतिहास, भूगोल, विज्ञान और राजनीतिक विज्ञान",
+      "इतिहास, भूगोल, राजनीतिक विज्ञान और अर्थशास्त्र",
+      "इतिहास, पर्यावरण विज्ञान, समाजशास्त्र और अर्थशास्त्र",
+      "भूगोल, राजनीतिक विज्ञान, समाजशास्त्र और मनोविज्ञान"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "2",
+    "expl": "Unofficial key: option (2). Upper-primary social studies draws content from history, geography, political science and economics.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। उच्च प्राथमिक सामाजिक अध्ययन इतिहास, भूगोल, राजनीतिक विज्ञान और अर्थशास्त्र से विषय-वस्तु ग्रहण करता है।"
+  },
+  {
+    "n": 86,
+    "sec": "Social Science",
+    "q": "Consider the following statements in the context of assessment in social science:\nA. Assessment should not be limited only to paper-and-pencil based examinations.\nB. Activities such as projects, field surveys, interviews and map-reading can be used for assessment.\nC. The main objective of assessment should be centred on reproduction of factual information.\nD. Assessment should enable students to present reasoned ideas and arguments following an evidence-based and empirical approach.\nWhich of the above statements are correct?",
+    "opts": [
+      "A, B, C and D",
+      "Only A, B and D",
+      "Only B, C and D",
+      "Only A, B and C"
+    ],
+    "hq": "सामाजिक विज्ञान में आकलन के संदर्भ में निम्नलिखित कथनों पर विचार करें :\nA. आकलन को केवल कागज़-कलम-आधारित परीक्षाओं तक सीमित नहीं रखना चाहिए।\nB. परियोजनाओं, क्षेत्रीय सर्वेक्षणों, साक्षात्कारों और मानचित्र-पठन जैसी गतिविधियों का उपयोग आकलन के लिए किया जा सकता है।\nC. आकलन का मुख्य उद्देश्य तथ्यात्मक जानकारी के पुनरुत्पादन पर केंद्रित होना चाहिए।\nD. आकलन को विद्यार्थियों को साक्ष्यों पर आधारित तथा अनुभवजन्य दृष्टिकोण का अनुसरण करते हुए तर्कसंगत विचार और तर्क प्रस्तुत करने में सक्षम बनाना चाहिए।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "hopts": [
+      "A, B, C और D",
+      "केवल A, B और D",
+      "केवल B, C और D",
+      "केवल A, B और C"
+    ],
+    "ans": [
+      1
+    ],
+    "key": "2",
+    "expl": "Unofficial key: option (2). Assessment should use varied authentic activities and evidence-based reasoning, not merely reproduction of facts, so A, B and D are correct.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (2)। आकलन में विविध प्रामाणिक गतिविधियाँ और साक्ष्य-आधारित तर्क होना चाहिए, केवल तथ्यों का पुनरुत्पादन नहीं, इसलिए A, B और D सही हैं।"
+  },
+  {
+    "n": 87,
+    "sec": "Social Science",
+    "q": "A social science teacher wants students to connect concepts given in the textbook with their immediate surroundings. Which feature of the textbook would be most suitable for this purpose?",
+    "opts": [
+      "Definitions given at the end of the chapter",
+      "Factual summary",
+      "Reflective prompts",
+      "Revision exercises"
+    ],
+    "hq": "एक सामाजिक विज्ञान शिक्षक चाहता है कि विद्यार्थी पाठ्यपुस्तक में दी गई अवधारणाओं को अपने तात्कालिक परिवेश से जोड़ें। पाठ्यपुस्तक की कौन-सी विशेषता इस उद्देश्य के लिए सर्वाधिक उपयुक्त होगी?",
+    "hopts": [
+      "अध्याय के अंत में दी गई परिभाषाएँ",
+      "तथ्यात्मक सारांश",
+      "चिंतनपरक संकेत",
+      "पुनरावृत्ति अभ्यास"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "3",
+    "expl": "Unofficial key: option (3). Reflective prompts invite learners to relate textbook concepts to their own surroundings and experience.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। चिंतनपरक संकेत शिक्षार्थियों को पाठ्यपुस्तक की अवधारणाओं को अपने परिवेश और अनुभव से जोड़ने के लिए प्रेरित करते हैं।"
+  },
+  {
+    "n": 88,
+    "sec": "Social Science",
+    "q": "A social science teacher wants to use literature to understand identity, cultures and historical experiences. Which of the following would be most suitable for this purpose?\nA. Diary entries and historical accounts\nB. Oral traditions and folk tales\nC. Limiting literature only to factual history textbooks\nD. Using literature mainly to memorise historical information\nChoose the correct option.",
+    "opts": [
+      "Only B, C and D",
+      "Only A and C",
+      "Only A, B and C",
+      "Only A and B"
+    ],
+    "hq": "एक सामाजिक विज्ञान शिक्षक विद्यार्थियों को पहचान, संस्कृतियों और ऐतिहासिक अनुभवों को समझने के लिए साहित्य का उपयोग करना चाहता है। निम्नलिखित में से कौन-से इस उद्देश्य के लिए सबसे उपयुक्त होंगे?\nA. डायरी लेख और ऐतिहासिक विवरण\nB. मौखिक परंपराएँ और लोककथाएँ\nC. साहित्य को केवल तथ्यात्मक ऐतिहासिक पाठ्यपुस्तकों तक सीमित रखना\nD. साहित्य का मुख्यतः ऐतिहासिक जानकारी को याद करने के लिए उपयोग करना\nसही विकल्प चुनें।",
+    "hopts": [
+      "केवल B, C और D",
+      "केवल A और C",
+      "केवल A, B और C",
+      "केवल A और B"
+    ],
+    "ans": [
+      3
+    ],
+    "key": "4",
+    "expl": "Unofficial key: option (4). Diary entries, historical accounts, oral traditions and folk tales reveal identity, culture and lived historical experience.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (4)। डायरी लेख, ऐतिहासिक विवरण, मौखिक परंपराएँ और लोककथाएँ पहचान, संस्कृति और ऐतिहासिक अनुभव को प्रकट करती हैं।"
+  },
+  {
+    "n": 89,
+    "sec": "Social Science",
+    "q": "A teacher wants to implement the pedagogical approach suggested at all levels. Which of the following classroom practices is most appropriate?",
+    "opts": [
+      "Using the same assessment tools for all subjects without paying attention to learning outcomes",
+      "Focusing mainly on memorising subject content through repeated practice",
+      "Using experiential learning, including hands-on learning, arts-integrated, sports-integrated and story-telling based pedagogy",
+      "Limiting classroom activities to textbook-based explanation and written exercises"
+    ],
+    "hq": "एक शिक्षक सभी स्तरों पर सुझाए गए शिक्षणशास्त्रीय दृष्टिकोण को लागू करना चाहता है। निम्नलिखित में से कौन-सी कक्षा-प्रथा सबसे उपयुक्त है?",
+    "hopts": [
+      "अधिगम के परिणामों पर ध्यान दिए बिना सभी विषयों के लिए समान आकलन उपकरणों का प्रयोग करना",
+      "बार-बार अभ्यास के माध्यम से मुख्य रूप से विषय-वस्तु को याद करने पर ध्यान केंद्रित करना",
+      "अनुभवात्मक अधिगम का प्रयोग करना, जिसमें हस्त-आधारित अधिगम, कला-एकीकृत, खेल-एकीकृत और कहानी-कथन-आधारित शिक्षणशास्त्र शामिल हों",
+      "कक्षा की गतिविधियों को पाठ्यपुस्तक-आधारित व्याख्या और लिखित अभ्यासों तक सीमित रखना"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "3",
+    "expl": "Unofficial key: option (3). The recommended approach is experiential learning through hands-on, arts-integrated, sports-integrated and story-telling based pedagogy.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। सुझाया गया दृष्टिकोण हस्त-आधारित, कला-एकीकृत, खेल-एकीकृत और कहानी-कथन-आधारित अनुभवात्मक अधिगम है।"
+  },
+  {
+    "n": 90,
+    "sec": "Social Science",
+    "q": "In a Class VI social science teacher's class there are students whose home language is different from the language mainly used in textbooks. The teacher uses the home language where possible and presents bilingual teaching-learning material to bridge the gap. Which argument most accurately supports this practice?",
+    "opts": [
+      "Bilingual approaches should be limited only to language classes.",
+      "Students should be taught only through the language of the textbook.",
+      "Language-related differences should be addressed in such a way that they do not become a barrier to students' understanding.",
+      "The home language should replace the teaching of all other languages."
+    ],
+    "hq": "कक्षा VI के सामाजिक विज्ञान के शिक्षक की कक्षा में ऐसे विद्यार्थी हैं, जिनकी घर की भाषा पाठ्यपुस्तकों में मुख्यतः प्रयुक्त भाषा से भिन्न है। शिक्षक जहाँ संभव हो, घर की भाषा का उपयोग करता है और अंतर को पाटने के लिए द्विभाषी शिक्षण-अधिगम सामग्री प्रस्तुत करता है। कौन-सा तर्क इस प्रथा का सबसे सटीक समर्थन करता है?",
+    "hopts": [
+      "द्विभाषी दृष्टिकोण केवल भाषा की कक्षाओं तक सीमित होने चाहिए।",
+      "विद्यार्थियों को केवल पाठ्यपुस्तक की भाषा के माध्यम से ही पढ़ाया जाना चाहिए।",
+      "भाषा-संबंधी भिन्नताओं को इस प्रकार संबोधित किया जाना चाहिए कि वे विद्यार्थियों की समझ में बाधा न बनें।",
+      "घर की भाषा को अन्य सभी भाषाओं के शिक्षण का स्थान ले लेना चाहिए।"
+    ],
+    "ans": [
+      2
+    ],
+    "key": "3",
+    "expl": "Unofficial key: option (3). Using the home language and bilingual material ensures language differences do not block understanding of social science concepts.",
+    "hexpl": "अनौपचारिक कुंजी: विकल्प (3)। घर की भाषा और द्विभाषी सामग्री का उपयोग सुनिश्चित करता है कि भाषा-भिन्नता सामाजिक विज्ञान की अवधारणाओं की समझ में बाधा न बने।"
+  }
+]
