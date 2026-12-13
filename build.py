@@ -38,7 +38,10 @@ _dec12_qs=[]
 for _f in ('dec12_cdp1_30.json','dec12_sst31_60.json','dec12_sst61_90.json','dec12_eng121_150.json'):
     _dec12_qs+=json.load(open(_f))
 _dec12_qs.sort(key=lambda q:q['n'])
+for _q in _dec12_qs:
+    if isinstance(_q['ans'],int): _q['ans']=[_q['ans']]
 assert len(_dec12_qs)==120, len(_dec12_qs)
+assert all(isinstance(q['ans'],list) and q['ans'] for q in _dec12_qs)
 assert all(len(q['opts'])==4 and len(q['hopts'])==4 for q in _dec12_qs)
 PAPERS.insert(0,{'id':'dec12-2026','label':'🆕 12 Dec 2026 Paper-II — Unofficial (120 Q)',
  'set':'E7 (DET-26-II)','date':'12 Dec 2026',
